@@ -1,0 +1,16 @@
+Glance English đưa một từ tiếng Anh lên màn hình khóa, để bạn học thêm một chút mỗi lần nhìn vào điện thoại.
+
+Mỗi từ có phiên âm IPA, loại từ, giải thích nghĩa bằng tiếng Anh đơn giản và một câu ví dụ.
+
+Tính năng:
+* Hiện từ trên hình nền màn hình khóa, trong thông báo ghim, hoặc cả hai
+* Tự chọn số lần đổi từ mỗi ngày và khoảng giờ đổi từ
+* Nút "Nghe phát âm" đọc từ và câu ví dụ bằng bộ đọc giọng nói có sẵn trên máy
+* Các nhóm từ để chọn: A2, B1, B2 và 1000 từ thông dụng
+* Tự thêm từ và nhóm từ bằng cách dán hoặc mở file .txt
+
+Cần biết:
+* Khi bật đổi hình nền, ứng dụng sẽ thay hình nền màn hình khóa hiện tại. Hãy lưu lại hình cũ nếu muốn giữ.
+* Phần phát âm cần bộ đọc giọng nói có giọng tiếng Anh.
+* Ứng dụng không xin quyền truy cập internet, không quảng cáo, không theo dõi.
+* Có nút tùy chọn để mở MoMo ủng hộ tác giả và mở kênh YouTube của tác giả.
