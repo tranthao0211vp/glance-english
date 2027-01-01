@@ -14,8 +14,8 @@ android {
         minSdk 24
         targetSdk 34
         // Mỗi bản phát hành tăng cả hai số. F-Droid đọc trực tiếp hai dòng này.
-        versionCode 17
-        versionName '1.17'
+        versionCode 18
+        versionName '1.18'
     }
 
     signingConfigs {
