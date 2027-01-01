@@ -1,0 +1,92 @@
+# Mỗi dòng: từ|loại từ|IPA|nghĩa tiếng Anh|ví dụ
+ability|noun|/əˈbɪləti/|the skill or power to do something|She has the ability to explain hard ideas simply.
+accept|verb|/əkˈsept/|to agree to take something that is offered|I accepted the job offer yesterday.
+achieve|verb|/əˈtʃiːv/|to succeed in reaching a goal after effort|He achieved his dream of becoming a doctor.
+advantage|noun|/ədˈvæntɪdʒ/|something that helps you do better than others|Speaking two languages is a big advantage.
+ancient|adjective|/ˈeɪnʃənt/|very old, from a time long ago|They visited an ancient temple in the hills.
+appear|verb|/əˈpɪr/|to start to be seen|A rainbow appeared after the rain.
+argue|verb|/ˈɑːrɡjuː/|to speak angrily because you disagree|The brothers often argue about money.
+arrange|verb|/əˈreɪndʒ/|to plan and prepare for something|Can you arrange a meeting for Monday?
+attend|verb|/əˈtend/|to go to an event or a place|Over two hundred people attended the wedding.
+available|adjective|/əˈveɪləbl/|able to be used or reached|Is there a room available tonight?
+avoid|verb|/əˈvɔɪd/|to stay away from something or stop it happening|Leave early to avoid the traffic.
+behave|verb|/bɪˈheɪv/|to act in a particular way|The children behaved well at dinner.
+benefit|noun|/ˈbenɪfɪt/|a good or helpful effect|Regular exercise has many benefits.
+borrow|verb|/ˈbɑːroʊ/|to take something and give it back later|May I borrow your pen?
+celebrate|verb|/ˈselɪbreɪt/|to do something enjoyable on a special day|We celebrated her birthday at the beach.
+choice|noun|/tʃɔɪs/|a decision between two or more things|You made the right choice.
+common|adjective|/ˈkɑːmən/|happening often or found in many places|Colds are common in winter.
+compare|verb|/kəmˈper/|to look at how things are similar or different|Compare the prices before you buy.
+complain|verb|/kəmˈpleɪn/|to say that you are not happy about something|The guests complained about the noise.
+connect|verb|/kəˈnekt/|to join two or more things together|This bridge connects the two towns.
+consider|verb|/kənˈsɪdər/|to think carefully about something|We are considering moving to the city.
+crowded|adjective|/ˈkraʊdɪd/|full of people|The bus was crowded this morning.
+damage|noun|/ˈdæmɪdʒ/|physical harm done to something|The flood caused serious damage to the houses.
+depend|verb|/dɪˈpend/|to need someone or something, or be decided by it|Our plans depend on the weather.
+describe|verb|/dɪˈskraɪb/|to say what someone or something is like|Can you describe the man you saw?
+destroy|verb|/dɪˈstrɔɪ/|to damage something so badly it cannot be used|The fire destroyed the old factory.
+develop|verb|/dɪˈveləp/|to grow or change into something better or bigger|Reading helps children develop their language.
+discover|verb|/dɪˈskʌvər/|to find something for the first time|They discovered a small beach behind the rocks.
+discuss|verb|/dɪˈskʌs/|to talk about something with other people|Let's discuss the problem tomorrow.
+distance|noun|/ˈdɪstəns/|the amount of space between two places|The distance from here to the sea is ten kilometres.
+earn|verb|/ɜːrn/|to get money for work that you do|She earns more than her husband.
+environment|noun|/ɪnˈvaɪrənmənt/|the natural world around us|Plastic waste harms the environment.
+expect|verb|/ɪkˈspekt/|to believe that something will happen|We expect heavy rain this evening.
+experience|noun|/ɪkˈspɪriəns/|knowledge or skill gained by doing something|He has ten years of teaching experience.
+fair|adjective|/fer/|treating everyone in an equal and right way|The judge made a fair decision.
+famous|adjective|/ˈfeɪməs/|known by many people|The town is famous for its silk.
+focus|verb|/ˈfoʊkəs/|to give attention to one particular thing|Focus on one task at a time.
+goal|noun|/ɡoʊl/|something you hope to achieve|My goal is to learn five words a day.
+guess|verb|/ɡes/|to give an answer without being sure|Can you guess how old she is?
+habit|noun|/ˈhæbɪt/|something you do often, almost without thinking|Drinking tea at night is an old habit of mine.
+huge|adjective|/hjuːdʒ/|extremely large|They made a huge cake for the party.
+imagine|verb|/ɪˈmædʒɪn/|to make a picture of something in your mind|Imagine a world without cars.
+improve|verb|/ɪmˈpruːv/|to become better or make something better|Your English has improved a lot.
+include|verb|/ɪnˈkluːd/|to have something as a part|The price includes breakfast.
+increase|verb|/ɪnˈkriːs/|to become more or make something more|The shop increased its prices.
+independent|adjective|/ˌɪndɪˈpendənt/|able to live or work without help from others|Living alone made her more independent.
+injury|noun|/ˈɪndʒəri/|harm done to a person's body|He missed the match because of a knee injury.
+invite|verb|/ɪnˈvaɪt/|to ask someone to come to an event|They invited us to their new house.
+journey|noun|/ˈdʒɜːrni/|a trip from one place to another|The journey took six hours by train.
+knowledge|noun|/ˈnɑːlɪdʒ/|facts and understanding gained by learning|Her knowledge of plants is amazing.
+lazy|adjective|/ˈleɪzi/|not wanting to work or be active|I feel lazy on Sunday mornings.
+lend|verb|/lend/|to give something to someone who will return it|Could you lend me some money?
+manage|verb|/ˈmænɪdʒ/|to succeed in doing something difficult|We managed to finish on time.
+memory|noun|/ˈmeməri/|the ability to remember, or something you remember|I have happy memories of that summer.
+mention|verb|/ˈmenʃn/|to speak about something in a few words|Did he mention my name?
+necessary|adjective|/ˈnesəseri/|needed in order to do something|It is necessary to book in advance.
+nervous|adjective|/ˈnɜːrvəs/|worried and slightly afraid|I get nervous before I speak in public.
+notice|verb|/ˈnoʊtɪs/|to see or become aware of something|Did you notice her new haircut?
+offer|verb|/ˈɔːfər/|to ask if someone would like something|He offered me a cup of coffee.
+opinion|noun|/əˈpɪnjən/|what you think about something|In my opinion, the book is better than the film.
+opportunity|noun|/ˌɑːpərˈtuːnəti/|a chance to do something good|This job is a great opportunity for you.
+ordinary|adjective|/ˈɔːrdneri/|normal and not special|It was just an ordinary day at work.
+perform|verb|/pərˈfɔːrm/|to do a task, or to act or sing for people|The band performed for two hours.
+permission|noun|/pərˈmɪʃn/|the act of allowing someone to do something|You need permission to park here.
+polite|adjective|/pəˈlaɪt/|behaving in a way that shows respect|It is polite to say thank you.
+popular|adjective|/ˈpɑːpjələr/|liked by many people|Football is popular all over the world.
+predict|verb|/prɪˈdɪkt/|to say what will happen in the future|Nobody can predict the future.
+prefer|verb|/prɪˈfɜːr/|to like one thing more than another|I prefer tea to coffee.
+prepare|verb|/prɪˈper/|to get ready for something|She is preparing for her final exams.
+prevent|verb|/prɪˈvent/|to stop something from happening|Washing your hands helps prevent illness.
+protect|verb|/prəˈtekt/|to keep someone or something safe|Sunglasses protect your eyes.
+quality|noun|/ˈkwɑːləti/|how good or bad something is|The quality of the food was excellent.
+realize|verb|/ˈriːəlaɪz/|to begin to understand something|I realized that I had left my keys at home.
+recent|adjective|/ˈriːsnt/|happening a short time ago|Her recent book is about travel.
+recognize|verb|/ˈrekəɡnaɪz/|to know someone or something you have seen before|I didn't recognize you with short hair.
+recommend|verb|/ˌrekəˈmend/|to say that something is good and worth trying|Can you recommend a good restaurant?
+reduce|verb|/rɪˈduːs/|to make something smaller or less|We must reduce our spending.
+refuse|verb|/rɪˈfjuːz/|to say no to something|He refused to answer the question.
+repair|verb|/rɪˈper/|to fix something that is broken|He repaired the bicycle himself.
+replace|verb|/rɪˈpleɪs/|to put a new thing in the place of an old one|It is time to replace the battery.
+rude|adjective|/ruːd/|not polite|It is rude to interrupt people.
+search|verb|/sɜːrtʃ/|to look carefully for something|They searched the whole house for the ring.
+similar|adjective|/ˈsɪmələr/|almost the same, but not exactly|Our houses look very similar.
+skill|noun|/skɪl/|the ability to do something well because of practice|Cooking is a useful skill.
+solve|verb|/sɑːlv/|to find the answer to a problem|She solved the puzzle in two minutes.
+succeed|verb|/səkˈsiːd/|to do what you tried or wanted to do|If you work hard, you will succeed.
+suggest|verb|/səˈdʒest/|to offer an idea for someone to think about|I suggest taking a taxi.
+support|verb|/səˈpɔːrt/|to help someone, often when life is hard|My friends supported me when I was ill.
+tradition|noun|/trəˈdɪʃn/|a custom that a group has followed for a long time|Making rice cakes at New Year is a family tradition.
+typical|adjective|/ˈtɪpɪkl/|showing the usual qualities of a person or thing|On a typical day, I get up at six.
+variety|noun|/vəˈraɪəti/|many different kinds of something|The market sells a wide variety of fruit.
