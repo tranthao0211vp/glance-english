@@ -1,0 +1,2 @@
+* Thêm nút "Từ tiếp theo" trong thông báo, bấm được cả ở màn hình khóa
+* Số lần đổi từ và khoảng giờ gọn lại trên một hàng trong phần cài đặt
