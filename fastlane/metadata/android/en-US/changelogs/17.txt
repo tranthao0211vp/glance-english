@@ -1,0 +1,2 @@
+* Definitions in the B1, B2 and 1000 common words groups have been rewritten to be shorter and clearer
+* New name, Glance English, and a new app icon
