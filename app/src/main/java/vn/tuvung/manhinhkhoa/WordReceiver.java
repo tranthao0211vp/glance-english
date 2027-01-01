@@ -5,7 +5,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.util.Log;
 
-/** Nhận báo thức đổi từ, sự kiện khởi động máy và khi thông báo bị vuốt đi. */
+/** Nhận báo thức đổi từ, nút "Từ tiếp theo", sự kiện khởi động máy và khi thông báo bị vuốt đi. */
 public class WordReceiver extends BroadcastReceiver {
     static final String ACTION_NEXT = "vn.tuvung.manhinhkhoa.NEXT";
     static final String ACTION_REPOST = "vn.tuvung.manhinhkhoa.REPOST";

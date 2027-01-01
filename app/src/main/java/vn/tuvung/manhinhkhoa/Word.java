@@ -61,7 +61,7 @@ final class Word {
     }
 
     /** Chuyển sang từ kế tiếp. Hết danh sách thì trộn lại thứ tự. */
-    static void advance(Context context) {
+    static synchronized void advance(Context context) {
         SharedPreferences prefs = Settings.prefs(context);
         int next = prefs.getInt("position", 0) + 1;
         SharedPreferences.Editor editor = prefs.edit();

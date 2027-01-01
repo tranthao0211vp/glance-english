@@ -29,6 +29,7 @@ import java.io.IOException;
 final class LockScreen {
     private static final String CHANNEL = "word";
     private static final int NOTIFICATION_ID = 1;
+    private static final Object NOTIFICATION_LOCK = new Object();
 
     private static final int[][] BACKGROUNDS = {
             {0xFF14304F, 0xFF1F6F78},
@@ -41,10 +42,22 @@ final class LockScreen {
     private LockScreen() {}
 
     /** Hiển thị từ hiện tại theo các cách đang bật. */
-    static synchronized void show(Context context) throws IOException {
-        Word word = Word.current(context);
-        showNotification(context, word);
+    static void show(Context context) throws IOException {
+        Word word;
+        // Thông báo đổi ngay, không phải chờ hình nền của lần bấm trước vẽ xong.
+        synchronized (NOTIFICATION_LOCK) {
+            word = Word.current(context);
+            showNotification(context, word);
+        }
         if (Settings.wallpaper(context)) {
+            showWallpaper(context, word);
+        }
+    }
+
+    private static synchronized void showWallpaper(Context context, Word word)
+            throws IOException {
+        // Khi bấm "Từ tiếp theo" nhiều lần liền, chỉ lần bấm cuối mới vẽ hình nền.
+        if (word.toLine().equals(Word.current(context).toLine())) {
             WallpaperManager manager = WallpaperManager.getInstance(context);
             if (!manager.isWallpaperSupported() || !manager.isSetWallpaperAllowed()) {
                 throw new IOException("Điện thoại không cho phép đổi hình nền");
@@ -87,9 +100,13 @@ final class LockScreen {
                 new Intent(context, WordReceiver.class).setAction(WordReceiver.ACTION_REPOST),
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 
-        // Nút chỉ hiện khi kéo mở rộng thông báo, bấm được cả khi máy đang khóa.
+        // Hai nút chỉ hiện khi kéo mở rộng thông báo, bấm được cả khi máy đang khóa.
         PendingIntent speak = PendingIntent.getService(context, 4,
                 new Intent(context, SpeakService.class),
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        PendingIntent next = PendingIntent.getBroadcast(context, 5,
+                new Intent(context, WordReceiver.class).setAction(WordReceiver.ACTION_NEXT)
+                        .addFlags(Intent.FLAG_RECEIVER_FOREGROUND),
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 
         builder.setSmallIcon(R.drawable.ic_notification)
@@ -106,7 +123,10 @@ final class LockScreen {
                 .setDeleteIntent(repost)
                 .addAction(new Notification.Action.Builder(
                         Icon.createWithResource(context, R.drawable.ic_notification),
-                        "Nghe phát âm", speak).build());
+                        "Nghe phát âm", speak).build())
+                .addAction(new Notification.Action.Builder(
+                        Icon.createWithResource(context, R.drawable.ic_notification),
+                        "Từ tiếp theo", next).build());
         manager.notify(NOTIFICATION_ID, builder.build());
     }
 

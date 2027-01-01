@@ -86,24 +86,15 @@ public class MainActivity extends Activity {
         wallpaperSwitch = toggle(page, "Đổi hình nền màn hình khóa", Settings.wallpaper(this));
         notificationSwitch = toggle(page, "Thông báo ghim", Settings.notification(this));
 
-        heading(page, "Số lần đổi từ mỗi ngày");
-        timesPicker = picker(1, Settings.MAX_TIMES, Settings.timesPerDay(this));
-        page.addView(timesPicker, wrap());
-
-        heading(page, "Đổi từ trong khoảng giờ");
-        LinearLayout hours = new LinearLayout(this);
-        hours.setGravity(Gravity.CENTER);
-        startPicker = picker(0, 23, Settings.startHour(this));
-        endPicker = picker(1, 24, Settings.endHour(this));
+        heading(page, "Lịch đổi từ");
+        LinearLayout schedule = new LinearLayout(this);
+        timesPicker = column(schedule, "Số lần mỗi ngày",
+                picker(1, Settings.MAX_TIMES, Settings.timesPerDay(this)));
+        startPicker = column(schedule, "Bắt đầu lúc", picker(0, 23, Settings.startHour(this)));
+        endPicker = column(schedule, "Kết thúc lúc", picker(1, 24, Settings.endHour(this)));
         labelHours(startPicker);
         labelHours(endPicker);
-        hours.addView(startPicker);
-        TextView until = new TextView(this);
-        until.setText("đến");
-        until.setPadding(dp(16), 0, dp(16), 0);
-        hours.addView(until);
-        hours.addView(endPicker);
-        page.addView(hours);
+        page.addView(schedule);
 
         saveButton = button(page, "Lưu và áp dụng", v -> save());
         statusView = text(page, 15, 0xFF1F7A6D);
@@ -417,11 +408,19 @@ public class MainActivity extends Activity {
         return Math.round(value * getResources().getDisplayMetrics().density);
     }
 
-    private LinearLayout.LayoutParams wrap() {
-        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
-        params.gravity = Gravity.CENTER_HORIZONTAL;
-        return params;
+    /** Thêm một ô chọn số có nhãn phía trên. Các ô trong hàng rộng bằng nhau. */
+    private NumberPicker column(LinearLayout row, String label, NumberPicker picker) {
+        LinearLayout column = new LinearLayout(this);
+        column.setOrientation(LinearLayout.VERTICAL);
+        column.setGravity(Gravity.CENTER_HORIZONTAL);
+        TextView title = text(column, 14, 0xFF333333);
+        title.setText(label);
+        title.setGravity(Gravity.CENTER);
+        column.addView(picker, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, dp(130)));
+        row.addView(column, new LinearLayout.LayoutParams(
+                0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
+        return picker;
     }
 
     private TextView text(LinearLayout parent, int size, int color) {
