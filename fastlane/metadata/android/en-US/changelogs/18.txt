@@ -1,0 +1,2 @@
+* New "Next word" button in the notification. It also works on the lock screen.
+* The number of changes per day and the hours now fit on one row in the settings
