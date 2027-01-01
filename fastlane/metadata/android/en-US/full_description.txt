@@ -1,0 +1,17 @@
+Glance English puts one English word on your lock screen, so you learn a little every time you look at your phone.
+
+Each word comes with its IPA transcription, word type, a definition in simple English and an example sentence.
+
+Features:
+* Shows the word on the lock screen wallpaper, in a pinned notification, or both
+* You choose how many times a day the word changes, and between which hours
+* "Listen" button reads the word and the example aloud, using the text-to-speech engine on your phone
+* Word groups to choose from: A2, B1, B2 and 1000 common words
+* Add your own words and groups by pasting text or opening a .txt file
+
+Good to know:
+* The app interface is in Vietnamese. Definitions and examples are in English.
+* The app replaces your lock screen wallpaper while that option is on, so save your current one first if you want to keep it.
+* Pronunciation needs a text-to-speech engine with an English voice.
+* The app does not ask for internet permission, and it has no ads and no tracking.
+* Optional buttons open the MoMo app for donations and the author's YouTube channel.
