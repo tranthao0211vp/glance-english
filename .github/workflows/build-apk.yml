@@ -1,0 +1,55 @@
+name: Tao file APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Lay ma nguon
+        uses: actions/checkout@v7
+
+      - name: Tai Gradle
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/gradle.zip" https://services.gradle.org/distributions/gradle-8.11.1-bin.zip
+          echo "f397b287023acdba1e9f6fc5ea72d22dd63669d59ed4a289a29b1a76eee151c6  $RUNNER_TEMP/gradle.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/gradle.zip" -d "$RUNNER_TEMP"
+
+      - name: Tao APK
+        env:
+          SIGNING_KEY_BASE64: ${{ secrets.SIGNING_KEY_BASE64 }}
+          SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
+          SIGNING_KEY_FILE: ${{ runner.temp }}/signing.p12
+        run: |
+          if [ -z "$SIGNING_KEY_BASE64" ] || [ -z "$SIGNING_PASSWORD" ]; then
+            echo "Thieu SIGNING_KEY_BASE64 hoac SIGNING_PASSWORD trong Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          echo "$SIGNING_KEY_BASE64" | base64 -di > "$SIGNING_KEY_FILE"
+          export JAVA_HOME="$JAVA_HOME_17_X64"
+          "$RUNNER_TEMP/gradle-8.11.1/bin/gradle" --no-daemon assembleRelease
+          cp app/build/outputs/apk/release/app-release.apk GlanceEnglish.apk
+          rm -f "$SIGNING_KEY_FILE"
+          "$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -n 1)apksigner" verify --print-certs GlanceEnglish.apk | grep SHA-256 | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Dua APK len trang Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n "s/^ *versionName '\(.*\)'.*/\1/p" app/build.gradle)
+          test -n "$version"
+          if gh release view "v$version" > /dev/null 2>&1; then
+            echo "Ban v$version da phat hanh. Tang versionCode va versionName trong app/build.gradle de ra ban moi."
+            exit 0
+          fi
+          gh release create "v$version" GlanceEnglish.apk \
+            --target "${{ github.sha }}" \
+            --title "Glance English $version" \
+            --notes "Tai file GlanceEnglish.apk ben duoi ve dien thoai Android de cai dat."
