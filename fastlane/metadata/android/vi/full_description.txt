@@ -7,6 +7,8 @@ Tính năng:
 * Tự chọn số lần đổi từ mỗi ngày và khoảng giờ đổi từ
 * Nút "Nghe phát âm" đọc từ và câu ví dụ bằng bộ đọc giọng nói có sẵn trên máy
 * Các nhóm từ để chọn: A2, B1, B2 và 1000 từ thông dụng
+* Chọn chủ đề muốn học trong các nhóm từ, ví dụ thời tiết hoặc nấu ăn
+* Điền các từ chỉ muốn học trong hôm nay
 * Tự thêm từ và nhóm từ bằng cách dán hoặc mở file .txt
 
 Cần biết:
