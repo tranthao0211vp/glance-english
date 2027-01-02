@@ -1,0 +1,2502 @@
+# Chủ đề chung của từ: từ|loại từ|chủ đề 1;chủ đề 2
+# Chủ đề riêng của một nghĩa, được ưu tiên hơn: từ|loại từ|nghĩa|chủ đề (để trống nếu không thuộc chủ đề nào)
+TV show|noun phrase|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+TV|noun|Nghệ thuật và giải trí;Khoa học và công nghệ;Giao tiếp và truyền thông
+a book about|phrase|Nghệ thuật và giải trí
+a burst of speed|phrase|Giao thông
+a change of direction|phrase|Giao thông
+a checked pattern|phrase|Quần áo và thời trang
+a cure for|phrase|Sức khỏe
+a demand for|phrase|Tiền bạc và mua sắm
+a fan of|phrase|Thể thao;Nghệ thuật và giải trí
+a game against|phrase|Thể thao
+a good cook|phrase|Nấu ăn
+a joke about|phrase|Nghệ thuật và giải trí
+a letter about|phrase|Giao tiếp và truyền thông
+a picture of|phrase|Nghệ thuật và giải trí
+a plain pattern|phrase|Quần áo và thời trang
+a question about|phrase|Học tập
+a recipe for|phrase|Nấu ăn
+a relationship with|phrase|Bạn bè và các mối quan hệ
+a striped pattern|phrase|Quần áo và thời trang
+a trend in|phrase|Quần áo và thời trang
+a view of|phrase|Thiên nhiên và môi trường;Du lịch
+a waste of time|phrase|Thời gian
+a work of art|phrase|Nghệ thuật và giải trí
+abroad|adverb|Du lịch
+absent from|phrase|Công việc và kinh doanh
+academically|adverb|Học tập
+academic|adjective|Học tập
+academy|noun|Học tập
+accent|noun|Giao tiếp và truyền thông
+accepting|adjective|Tính cách
+accident|noun|Giao thông
+accommodation|noun|Nhà cửa;Du lịch
+account|noun|Tiền bạc và mua sắm
+accusation|noun|Tội phạm và pháp luật
+accuse of|phrase|Tội phạm và pháp luật
+accuse somebody of|phrase|Tội phạm và pháp luật
+accused|adjective|Tội phạm và pháp luật
+accused|noun|Tội phạm và pháp luật
+accuse|verb|Tội phạm và pháp luật
+act in a play|phrase|Nghệ thuật và giải trí
+acting|noun|Nghệ thuật và giải trí
+action|noun|Nghệ thuật và giải trí
+activity|noun|Nghệ thuật và giải trí
+actor|noun|Nghệ thuật và giải trí;Công việc và kinh doanh
+actress|noun|Nghệ thuật và giải trí
+act|verb|Nghệ thuật và giải trí
+addicted to|phrase|Sức khỏe
+addicted|adjective|Sức khỏe
+addiction|noun|Sức khỏe
+addictive|adjective|Sức khỏe
+addict|noun|Sức khỏe
+admiration|noun|Bạn bè và các mối quan hệ;Cảm xúc
+admire for|phrase|Bạn bè và các mối quan hệ
+admire somebody for|phrase|Bạn bè và các mối quan hệ
+admire|verb|Bạn bè và các mối quan hệ
+admit|verb|Tội phạm và pháp luật
+adult|noun|Gia đình
+advertisement|noun|Công việc và kinh doanh;Tiền bạc và mua sắm;Giao tiếp và truyền thông
+advertiser|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+advertise|verb|Công việc và kinh doanh;Tiền bạc và mua sắm
+advertising|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+advert|noun|Công việc và kinh doanh;Tiền bạc và mua sắm;Giao tiếp và truyền thông
+advice|noun|Giao tiếp và truyền thông
+advise|verb|Giao tiếp và truyền thông
+afford to do|phrase|Tiền bạc và mua sắm
+affordable|adjective|Tiền bạc và mua sắm
+afford|verb|Tiền bạc và mua sắm
+afraid of heights|phrase|Cảm xúc
+afraid of|phrase|Cảm xúc
+afraid to do|phrase|Cảm xúc
+after|preposition|Thời gian
+against the law|phrase|Tội phạm và pháp luật
+age|noun|Gia đình
+ago|adverb|Thời gian
+air|noun|Thiên nhiên và môi trường
+alive|adjective|Sức khỏe
+all over the world|phrase|Du lịch
+allergic to|phrase|Sức khỏe
+allergic|adjective|Sức khỏe
+allergy|noun|Sức khỏe
+allowable|adjective|Tội phạm và pháp luật
+allowance|noun|Gia đình;Tiền bạc và mua sắm
+already|adverb|Thời gian
+alternative medicine|noun phrase|Sức khỏe
+alternative therapy|noun phrase|Sức khỏe
+always|adverb|Thời gian
+amateur|noun|Thể thao
+amazed at|phrase|Cảm xúc
+amaze|verb|Cảm xúc
+ambition|noun|Tính cách;Công việc và kinh doanh
+amusement|noun|Cảm xúc
+amuse|verb|Cảm xúc
+amusingly|adverb|Cảm xúc
+amusing|adjective|Cảm xúc
+an advert for|phrase|Tiền bạc và mua sắm
+an argument about|phrase|Bạn bè và các mối quan hệ
+an attack on|phrase|Tội phạm và pháp luật
+an introduction to|phrase|Học tập
+ancient|adjective|Thời gian
+angry about|phrase|Cảm xúc
+angry|adjective|Cảm xúc
+animal|noun|Thiên nhiên và môi trường;Động vật
+announce something to|phrase|Giao tiếp và truyền thông
+announce that|phrase|Giao tiếp và truyền thông
+announced|adjective|Giao tiếp và truyền thông
+announcement|noun|Giao tiếp và truyền thông
+announcer|noun|Giao tiếp và truyền thông
+announce|verb|Giao tiếp và truyền thông
+annoy|verb|Cảm xúc
+answer a question|phrase|Học tập;Giao tiếp và truyền thông
+answer|verb|Học tập;Giao tiếp và truyền thông
+anxiety|noun|Cảm xúc
+anxious about|phrase|Cảm xúc
+anxiously|adverb|Cảm xúc
+anxious|adjective|Cảm xúc
+apartment|noun|Nhà cửa
+apologise for|phrase|Bạn bè và các mối quan hệ
+apologise to|phrase|Bạn bè và các mối quan hệ
+apologise|verb|Bạn bè và các mối quan hệ
+appearance|noun|Cơ thể và ngoại hình
+apple|noun|Ăn uống
+applicant|noun|Công việc và kinh doanh
+application|noun|Công việc và kinh doanh
+apply for a job|phrase|Công việc và kinh doanh
+apply for|phrase|Công việc và kinh doanh
+apply in writing|phrase|Công việc và kinh doanh
+apply make-up|phrase|Cơ thể và ngoại hình;Quần áo và thời trang
+apply|verb|Công việc và kinh doanh
+appreciate|verb|Cảm xúc
+appreciation|noun|Cảm xúc
+appreciatively|adverb|Cảm xúc
+appreciative|adjective|Cảm xúc
+argue about|phrase|Bạn bè và các mối quan hệ;Giao tiếp và truyền thông
+argue that|phrase|Giao tiếp và truyền thông
+argue with|phrase|Bạn bè và các mối quan hệ
+argue|verb|Bạn bè và các mối quan hệ
+argumentative|adjective|Tính cách
+argument|noun|Bạn bè và các mối quan hệ
+arm|noun|Cơ thể và ngoại hình
+around the world|phrase|Du lịch
+arrest somebody for|phrase|Tội phạm và pháp luật
+arrest|verb|Tội phạm và pháp luật
+arrival|noun|Du lịch
+arrive at|phrase|Du lịch
+arrive in|phrase|Du lịch
+arrive|verb|Du lịch;Giao thông
+art exhibition|noun phrase|Nghệ thuật và giải trí
+art gallery|noun phrase|Nghệ thuật và giải trí
+article|noun|Giao tiếp và truyền thông
+artificial|adjective|Khoa học và công nghệ
+artistic|adjective|Tính cách;Nghệ thuật và giải trí
+artist|noun|Nghệ thuật và giải trí
+art|noun|Nghệ thuật và giải trí
+ashamed of|phrase|Cảm xúc
+ask a question|phrase|Học tập;Giao tiếp và truyền thông
+ask for|phrasal verb|Giao tiếp và truyền thông
+ask if|phrase|Giao tiếp và truyền thông
+ask somebody something|phrase|Giao tiếp và truyền thông
+ask somebody to do|phrase|Giao tiếp và truyền thông
+ask|verb|Giao tiếp và truyền thông
+assistant|noun|Công việc và kinh doanh
+at a certain time|phrase|Thời gian
+at first|phrase|Thời gian
+at high speed|phrase|Giao thông
+at last|phrase|Thời gian
+at night|phrase|Thời gian
+at risk|phrase|Sức khỏe
+at short notice|phrase|Thời gian
+at somebody's expense|phrase|Tiền bạc và mua sắm
+at the age of|phrase|Gia đình
+at the beginning of|phrase|Thời gian
+at the moment|phrase|Thời gian
+at times|phrase|Thời gian
+at work|phrase|Công việc và kinh doanh
+at your own expense|phrase|Tiền bạc và mua sắm
+athlete|noun|Thể thao
+athletics|noun|Thể thao
+athletic|adjective|Thể thao
+attached to|phrase|Bạn bè và các mối quan hệ;Cảm xúc
+attack something|phrase|Tội phạm và pháp luật
+attack|verb|Tội phạm và pháp luật
+attendance|noun|Học tập
+attendant|noun|Công việc và kinh doanh
+attend|verb|Học tập
+attentive|adjective|Tính cách;Học tập
+attitude|noun|Tính cách
+attraction|noun|Du lịch
+attractive|adjective|Cơ thể và ngoại hình;Quần áo và thời trang
+audience|noun|Nghệ thuật và giải trí
+audition|noun|Nghệ thuật và giải trí
+aunt|noun|Gia đình
+authority|noun|Chính trị và xã hội
+author|noun|Nghệ thuật và giải trí
+automatic|adjective|Khoa học và công nghệ
+baby|noun|Gia đình
+bad-tempered|adjective|Tính cách
+bakery|noun|Ăn uống
+baker|noun|Nấu ăn;Công việc và kinh doanh
+bake|verb|Nấu ăn
+ball|noun|Thể thao
+ban somebody from|phrase|Tội phạm và pháp luật
+ban something|phrase|Tội phạm và pháp luật;Chính trị và xã hội
+banana|noun|Ăn uống
+bandage|noun|Sức khỏe
+band|noun|Nghệ thuật và giải trí
+bank account|noun phrase|Tiền bạc và mua sắm
+bank holiday|noun phrase|Du lịch;Chính trị và xã hội
+bank|noun|Tiền bạc và mua sắm
+bargain|noun|Tiền bạc và mua sắm
+bargain|verb|Tiền bạc và mua sắm
+bar|noun|Ăn uống
+bat|noun|Thể thao
+be a part of|phrase|Bạn bè và các mối quan hệ
+be ahead of|phrase|Thể thao
+be at home|phrase|Nhà cửa
+be fun|phrase|Nghệ thuật và giải trí
+be in a play|phrase|Nghệ thuật và giải trí
+be in love with|phrase|Bạn bè và các mối quan hệ
+be involved in an accident|phrase|Giao thông
+be on holiday|phrase|Du lịch
+beat|verb|Thể thao
+beautiful|adjective|Cơ thể và ngoại hình
+beauty|noun|Cơ thể và ngoại hình
+bedroom|noun|Nhà cửa
+bed|noun|Nhà cửa
+before|preposition|Thời gian
+beggar|noun|Tiền bạc và mua sắm;Chính trị và xã hội
+beginner|noun|Học tập
+beg|verb|Tiền bạc và mua sắm
+behave|verb|Tính cách
+behavior|noun|Tính cách
+behaviour|noun|Tính cách
+bend|verb|Cơ thể và ngoại hình
+beneficial|adjective|Sức khỏe
+bent|verb|Cơ thể và ngoại hình
+best clothes|phrase|Quần áo và thời trang
+best friend|noun phrase|Bạn bè và các mối quan hệ
+big business|noun phrase|Công việc và kinh doanh
+bill|noun|Tiền bạc và mua sắm
+bird|noun|Động vật
+birthday party|noun phrase|Bạn bè và các mối quan hệ;Nghệ thuật và giải trí
+birthday|noun|Gia đình;Thời gian
+blame for|phrase|Bạn bè và các mối quan hệ
+blood|noun|Cơ thể và ngoại hình;Sức khỏe
+blouse|noun|Quần áo và thời trang
+board game|noun phrase|Thể thao;Nghệ thuật và giải trí
+boast of|phrase|Tính cách
+body|noun|Cơ thể và ngoại hình
+boiler|noun|Nhà cửa
+boiling|adjective|Nấu ăn;Khoa học và công nghệ
+boil|verb|Nấu ăn
+book a table|phrase|Ăn uống
+book|noun|Nghệ thuật và giải trí
+book|verb|Du lịch
+border|noun|Du lịch;Chính trị và xã hội
+bored with|phrase|Cảm xúc
+boredom|noun|Cảm xúc
+bored|adjective|Cảm xúc
+bore|verb|Cảm xúc
+boringly|adverb|Cảm xúc
+boring|adjective|Cảm xúc
+born|adjective|Gia đình
+borrow from|phrase|Tiền bạc và mua sắm
+borrow something from|phrase|Tiền bạc và mua sắm
+borrow|verb|Tiền bạc và mua sắm
+bossy|adjective|Tính cách
+boss|noun|Công việc và kinh doanh
+bowl|noun|Nấu ăn;Ăn uống
+boyfriend|noun|Bạn bè và các mối quan hệ
+boy|noun|Gia đình
+brain|noun|Cơ thể và ngoại hình
+brand|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+bravery|noun|Tính cách
+brave|adjective|Tính cách
+break a promise|phrase|Bạn bè và các mối quan hệ
+break down|phrasal verb|Giao thông;Khoa học và công nghệ
+break into|phrasal verb|Tội phạm và pháp luật
+break out|phrasal verb|Sức khỏe;Tội phạm và pháp luật
+break|noun|Thời gian
+break|verb|Tội phạm và pháp luật
+breathe|verb|Cơ thể và ngoại hình;Sức khỏe
+bring forward|phrasal verb|Công việc và kinh doanh;Thời gian
+bring in|phrasal verb|Tội phạm và pháp luật
+bring on|phrasal verb|Sức khỏe
+bring out|phrasal verb|Công việc và kinh doanh
+bring up|phrasal verb|Gia đình;Giao tiếp và truyền thông
+broadcast|noun|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+broadcast|verb|Giao tiếp và truyền thông
+broadsheet|noun|Giao tiếp và truyền thông
+brother|noun|Gia đình
+brush somebody's hair|phrase|Cơ thể và ngoại hình
+budget|noun|Tiền bạc và mua sắm
+building|noun|Nhà cửa
+bulletin|noun|Giao tiếp và truyền thông
+bully|verb|Bạn bè và các mối quan hệ
+burglar|noun|Tội phạm và pháp luật
+business expenses|noun phrase|Công việc và kinh doanh;Tiền bạc và mua sắm
+business trip|noun phrase|Du lịch;Công việc và kinh doanh
+business|noun|Công việc và kinh doanh
+button|noun|Khoa học và công nghệ
+buy from|phrase|Tiền bạc và mua sắm
+buyer|noun|Tiền bạc và mua sắm
+buy|verb|Tiền bạc và mua sắm
+by bus|phrase|Giao thông
+by credit card|phrase|Tiền bạc và mua sắm
+by heart|phrase|Học tập
+by phone|phrase|Giao tiếp và truyền thông
+bystander|noun|Tội phạm và pháp luật
+café|noun|Ăn uống
+calculate|verb|Khoa học và công nghệ
+call back|phrasal verb|Giao tiếp và truyền thông
+call off|phrasal verb|Công việc và kinh doanh
+call|verb|Giao tiếp và truyền thông
+calm down|phrasal verb|Cảm xúc
+calm|adjective|Cảm xúc;Tính cách
+camera|noun|Du lịch;Nghệ thuật và giải trí;Khoa học và công nghệ
+cancel|verb|Du lịch
+cancer|noun|Sức khỏe
+candidate|noun|Công việc và kinh doanh;Chính trị và xã hội
+candle|noun|Nhà cửa
+capital punishment|noun phrase|Tội phạm và pháp luật
+capital|noun|Chính trị và xã hội
+captain|noun|Giao thông
+care about|phrase|Bạn bè và các mối quan hệ
+care for|phrase|Gia đình
+career|noun|Công việc và kinh doanh
+careful|adjective|Tính cách
+careless|adjective|Tính cách
+caring|adjective|Tính cách
+carry out research into|phrase|Khoa học và công nghệ
+cartoon|noun|Nghệ thuật và giải trí
+car|noun|Giao thông
+cash|noun|Tiền bạc và mua sắm
+catalogue|noun|Tiền bạc và mua sắm
+catch on|phrasal verb|Học tập
+catch|verb|Giao thông
+celebrate|verb|Nghệ thuật và giải trí
+century|noun|Thời gian
+certificate|noun|Học tập
+certified|adjective|Công việc và kinh doanh
+chair|noun|Nhà cửa
+champion|noun|Thể thao
+change|noun|Tiền bạc và mua sắm
+change|verb|Du lịch;Tiền bạc và mua sắm
+channel|noun|Giao tiếp và truyền thông
+character|noun|Nghệ thuật và giải trí
+charge somebody for|phrase|Tiền bạc và mua sắm
+charge somebody with|phrase|Tội phạm và pháp luật
+charge|verb|Tiền bạc và mua sắm;Tội phạm và pháp luật
+charity|noun|Tiền bạc và mua sắm;Chính trị và xã hội
+chase after|phrasal verb|Tội phạm và pháp luật
+chat about|phrase|Bạn bè và các mối quan hệ;Giao tiếp và truyền thông
+cheat at|phrase|Thể thao
+cheat|verb|Thể thao
+check in|phrasal verb|Du lịch
+check out|phrasal verb|Du lịch
+checked|adjective|Quần áo và thời trang
+checkout|noun|Tiền bạc và mua sắm
+cheer up|phrasal verb|Cảm xúc
+chef|noun|Nấu ăn;Công việc và kinh doanh
+chemical|adjective|Khoa học và công nghệ
+chemistry|noun|Học tập;Khoa học và công nghệ
+chemist|noun|Khoa học và công nghệ
+chess|noun|Thể thao;Nghệ thuật và giải trí
+chew|verb|Ăn uống
+chicken|noun|Nấu ăn;Ăn uống;Động vật
+childhood|noun|Gia đình
+children|noun|Gia đình
+child|noun|Gia đình
+chop|verb|Nấu ăn
+citizen|noun|Chính trị và xã hội
+city|noun|Chính trị và xã hội
+classical|adjective|Nghệ thuật và giải trí
+classmate|noun|Bạn bè và các mối quan hệ;Học tập
+class|noun|Học tập
+clean|adjective|Nhà cửa
+clear a debt|phrase|Tiền bạc và mua sắm
+clear the table|phrase|Ăn uống;Nhà cửa
+clear up|phrasal verb|Nhà cửa;Thời tiết
+clear|adjective|Thời tiết
+clever|adjective|Tính cách;Học tập
+click|verb|Khoa học và công nghệ
+climate|noun|Thời tiết;Thiên nhiên và môi trường
+clinic|noun|Sức khỏe
+close down|phrasal verb|Công việc và kinh doanh
+close|adjective|Bạn bè và các mối quan hệ
+clothes line|noun phrase|Nhà cửa;Quần áo và thời trang
+clothes peg|noun phrase|Nhà cửa;Quần áo và thời trang
+clothing|noun|Quần áo và thời trang
+cloth|noun|Quần áo và thời trang
+cloud|noun|Thời tiết
+club|noun|Nghệ thuật và giải trí
+coach|noun|Giao thông;Thể thao
+coffee|noun|Ăn uống
+coin|noun|Tiền bạc và mua sắm
+cold|adjective|Thời tiết
+colleague|noun|Bạn bè và các mối quan hệ;Công việc và kinh doanh
+collection|noun|Nghệ thuật và giải trí
+collector|noun|Nghệ thuật và giải trí
+collect|verb|Nghệ thuật và giải trí
+college|noun|Học tập
+columnist|noun|Giao tiếp và truyền thông
+come back|phrasal verb|Du lịch
+come down with|phrasal verb|Sức khỏe
+come forward|phrasal verb|Tội phạm và pháp luật
+come into|phrasal verb|Tiền bạc và mua sắm
+come on|phrasal verb|Nghệ thuật và giải trí
+come out|phrasal verb|Nghệ thuật và giải trí
+come round|phrasal verb|Bạn bè và các mối quan hệ;Sức khỏe
+comedian|noun|Nghệ thuật và giải trí
+comedy|noun|Nghệ thuật và giải trí
+comfort|noun|Cảm xúc
+comfort|verb|Cảm xúc
+comic|adjective|Nghệ thuật và giải trí
+comment on|phrase|Giao tiếp và truyền thông
+commentator|noun|Thể thao;Giao tiếp và truyền thông
+commerce|noun|Công việc và kinh doanh
+commercial break|noun phrase|Giao tiếp và truyền thông
+commercially|adverb|Công việc và kinh doanh
+commercial|adjective|Công việc và kinh doanh;Tiền bạc và mua sắm
+commit|verb|Tội phạm và pháp luật
+communicate with|phrase|Giao tiếp và truyền thông
+communicate|verb|Giao tiếp và truyền thông
+communication|noun|Giao tiếp và truyền thông
+communicative|adjective|Tính cách;Giao tiếp và truyền thông
+communicator|noun|Giao tiếp và truyền thông
+community|noun|Chính trị và xã hội
+commute|verb|Giao thông;Công việc và kinh doanh
+company|noun|Bạn bè và các mối quan hệ;Công việc và kinh doanh
+compete against|phrase|Thể thao
+compete for|phrase|Thể thao
+compete in|phrase|Thể thao
+compete|verb|Thể thao
+competition|noun|Thể thao
+competitively|adverb|Thể thao
+competitive|adjective|Tính cách;Thể thao
+competitor|noun|Thể thao
+complain about|phrase|Giao tiếp và truyền thông
+complain of|phrase|Sức khỏe
+complain|verb|Giao tiếp và truyền thông
+compliment somebody on|phrase|Bạn bè và các mối quan hệ
+composer|noun|Nghệ thuật và giải trí
+compose|verb|Nghệ thuật và giải trí
+composition|noun|Nghệ thuật và giải trí
+computer|noun|Khoa học và công nghệ
+concentrate on|phrase|Học tập
+concentrate|verb|Học tập
+concern|verb|Cảm xúc
+concert|noun|Nghệ thuật và giải trí
+conference|noun|Công việc và kinh doanh
+confidence|noun|Cảm xúc;Tính cách
+confident|adjective|Cảm xúc;Tính cách
+congratulate on|phrase|Bạn bè và các mối quan hệ
+congratulate somebody on|phrase|Bạn bè và các mối quan hệ
+connect to|phrase|Khoa học và công nghệ
+consider somebody for|phrase|Công việc và kinh doanh
+consumer|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+contact|noun|Giao tiếp và truyền thông
+contract|noun|Công việc và kinh doanh;Tội phạm và pháp luật
+conversation|noun|Giao tiếp và truyền thông
+converse|verb|Giao tiếp và truyền thông
+convicted|adjective|Tội phạm và pháp luật
+conviction|noun|Tội phạm và pháp luật
+convict|verb|Tội phạm và pháp luật
+cook a meal|phrase|Nấu ăn
+cookery|noun|Nấu ăn
+cooker|noun|Nấu ăn;Nhà cửa
+cook|noun|Nấu ăn
+cook|verb|Nấu ăn
+cool|adjective|Quần áo và thời trang;Thời tiết
+cooperate|verb|Bạn bè và các mối quan hệ
+cooperation|noun|Bạn bè và các mối quan hệ
+cooperative|adjective|Tính cách
+corporal punishment|noun phrase|Tội phạm và pháp luật
+correction|noun|Học tập
+correct|adjective|Học tập
+correspond with|phrase|Giao tiếp và truyền thông
+correspondence|noun|Giao tiếp và truyền thông
+cost a fortune|phrase|Tiền bạc và mua sắm
+costume|noun|Quần áo và thời trang;Nghệ thuật và giải trí
+cost|noun|Tiền bạc và mua sắm
+cotton|noun|Quần áo và thời trang
+cough|verb|Sức khỏe
+count on|phrasal verb|Bạn bè và các mối quan hệ
+countryside|noun|Thiên nhiên và môi trường
+country|noun|Chính trị và xã hội
+count|verb|Học tập
+couple|noun|Gia đình;Bạn bè và các mối quan hệ
+courageous|adjective|Tính cách
+courage|noun|Tính cách
+course|noun|Thể thao;Học tập
+court|noun|Thể thao;Tội phạm và pháp luật
+crash|noun|Giao thông
+crazy about|phrase|Cảm xúc
+creation|noun|Nghệ thuật và giải trí
+creativity|noun|Tính cách
+crime|noun|Tội phạm và pháp luật
+criminal|adjective|Tội phạm và pháp luật
+criminal|noun|Tội phạm và pháp luật
+criticise for|phrase|Bạn bè và các mối quan hệ
+criticise somebody for|phrase|Bạn bè và các mối quan hệ
+cross out|phrasal verb|Học tập
+crowded|adjective|Du lịch
+cruise|noun|Du lịch
+cuisine|noun|Nấu ăn;Ăn uống
+culturally|adverb|Nghệ thuật và giải trí;Chính trị và xã hội
+cultural|adjective|Nghệ thuật và giải trí;Chính trị và xã hội
+cultured|adjective|Tính cách;Nghệ thuật và giải trí
+culture|noun|Nghệ thuật và giải trí;Chính trị và xã hội
+cup|noun|Ăn uống
+cure|noun|Sức khỏe
+cure|verb|Sức khỏe
+currently|adverb|Thời gian
+current|adjective|Thời gian
+customer|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+cut down on|phrasal verb|Sức khỏe;Ăn uống
+cut off|phrasal verb|Khoa học và công nghệ;Giao tiếp và truyền thông
+cut somebody's hair|phrase|Cơ thể và ngoại hình
+daily|adjective|Thời gian
+data|noun|Khoa học và công nghệ
+daughter|noun|Gia đình
+day by day|phrase|Thời gian
+day job|noun phrase|Công việc và kinh doanh
+day trip|noun phrase|Du lịch
+day|noun|Thời gian
+dead|adjective|Sức khỏe
+deal|noun|Công việc và kinh doanh
+death|noun|Sức khỏe
+debate|noun|Giao tiếp và truyền thông
+debt|noun|Tiền bạc và mua sắm
+decade|noun|Thời gian
+decisive|adjective|Tính cách
+decorate|verb|Nhà cửa
+dedicated|adjective|Tính cách;Công việc và kinh doanh
+dedicate|verb|Công việc và kinh doanh
+dedication|noun|Tính cách;Công việc và kinh doanh
+defeat|verb|Thể thao
+degree|noun|Học tập
+delay|verb|Giao thông;Thời gian
+delivery|noun|Tiền bạc và mua sắm
+deliver|verb|Tiền bạc và mua sắm
+deny doing|phrase|Tội phạm và pháp luật
+deny|verb|Tội phạm và pháp luật
+department|noun|Công việc và kinh doanh
+departure|noun|Du lịch;Giao thông
+depart|verb|Du lịch;Giao thông
+depressed|adjective|Cảm xúc;Sức khỏe
+describe somebody as|phrase|Cơ thể và ngoại hình;Giao tiếp và truyền thông
+describe something to|phrase|Giao tiếp và truyền thông
+describe|verb|Giao tiếp và truyền thông
+desert|noun|Thiên nhiên và môi trường
+design|noun|Quần áo và thời trang
+design|verb|Quần áo và thời trang
+desire|verb|Cảm xúc
+destination|noun|Du lịch
+developed|adjective|Chính trị và xã hội
+developer|noun|Công việc và kinh doanh
+developing|adjective|Chính trị và xã hội
+die from|phrase|Sức khỏe
+die|verb|Sức khỏe
+digital|adjective|Khoa học và công nghệ
+dinner party|noun phrase|Bạn bè và các mối quan hệ;Ăn uống
+dinner|noun|Ăn uống
+direction|noun|Giao thông
+directly|adverb|Giao thông
+director|noun|Công việc và kinh doanh
+direct|adjective|Giao thông
+disability|noun|Sức khỏe
+disabled|adjective|Sức khỏe
+disappointed in|phrase|Cảm xúc
+disappointed with|phrase|Cảm xúc
+discomfort|noun|Sức khỏe
+disconnect from|phrase|Khoa học và công nghệ
+disconnect|verb|Khoa học và công nghệ
+discount|noun|Tiền bạc và mua sắm
+discovery|noun|Khoa học và công nghệ
+discover|verb|Khoa học và công nghệ
+discuss something with|phrase|Giao tiếp và truyền thông
+discussion|noun|Giao tiếp và truyền thông
+discuss|verb|Giao tiếp và truyền thông
+disease|noun|Sức khỏe
+disguise yourself|phrase|Cơ thể và ngoại hình
+disguised as|phrase|Tội phạm và pháp luật
+disgusted|adjective|Cảm xúc
+disgusting|adjective|Cảm xúc
+disgust|noun|Cảm xúc
+disgust|verb|Cảm xúc
+dishonesty|noun|Tính cách;Tội phạm và pháp luật
+dishonest|adjective|Tính cách
+dishwasher|noun|Nhà cửa;Khoa học và công nghệ
+dish|noun|Nấu ăn;Ăn uống
+dislike|verb|Cảm xúc
+disobedience|noun|Tính cách
+disobediently|adverb|Tính cách
+disobedient|adjective|Tính cách
+disobey|verb|Tội phạm và pháp luật
+distance|noun|Giao thông
+divorced|adjective|Gia đình
+dizzy|adjective|Sức khỏe
+do a job|phrase|Công việc và kinh doanh
+do an exercise|phrase|Sức khỏe;Thể thao
+do an experiment on|phrase|Khoa học và công nghệ
+do an impression of|phrase|Nghệ thuật và giải trí
+do business with|phrase|Công việc và kinh doanh
+do exercise|phrase|Sức khỏe;Thể thao
+do some work|phrase|Công việc và kinh doanh
+do somebody a favour|phrase|Bạn bè và các mối quan hệ
+do somebody good|phrase|Sức khỏe
+do the cooking|phrase|Nấu ăn
+do the shopping|phrase|Tiền bạc và mua sắm
+do the washing-up|phrase|Nhà cửa
+do up|phrasal verb|Nhà cửa;Quần áo và thời trang
+do without|phrasal verb|Tiền bạc và mua sắm
+do wrong|phrase|Tội phạm và pháp luật
+do your homework|phrase|Học tập
+doctor|noun|Sức khỏe
+dog|noun|Động vật
+door|noun|Nhà cửa
+dose|noun|Sức khỏe
+double lesson|noun phrase|Học tập
+draw up|phrasal verb|Công việc và kinh doanh
+draw|noun|Thể thao
+draw|verb|Thể thao;Nghệ thuật và giải trí
+dress up|phrasal verb|Quần áo và thời trang;Nghệ thuật và giải trí
+drink a toast to|phrase|Ăn uống
+drink to somebody's health|phrase|Sức khỏe;Ăn uống
+drink to|phrase|Ăn uống
+drink|verb|Ăn uống
+driven|verb|Giao thông
+driver|noun|Giao thông
+drive|verb|Giao thông
+drizzle|verb|Thời tiết
+drop in on|phrasal verb|Bạn bè và các mối quan hệ
+drop off|phrasal verb|Giao thông
+drop out of|phrasal verb|Học tập
+drove|verb|Giao thông
+drug|noun|Sức khỏe
+dry|adjective|Thời tiết
+during|preposition|Thời gian
+dye|verb|Cơ thể và ngoại hình;Quần áo và thời trang
+early|adverb|Thời gian
+earn a fortune|phrase|Tiền bạc và mua sắm
+earn interest|phrase|Tiền bạc và mua sắm
+earn|verb|Công việc và kinh doanh;Tiền bạc và mua sắm
+earth|noun|Thiên nhiên và môi trường
+eat out|phrasal verb|Ăn uống
+eat|verb|Ăn uống
+economically|adverb|Tiền bạc và mua sắm
+economical|adjective|Tiền bạc và mua sắm
+economics|noun|Học tập;Tiền bạc và mua sắm
+economic|adjective|Công việc và kinh doanh;Tiền bạc và mua sắm;Chính trị và xã hội
+economist|noun|Tiền bạc và mua sắm
+economy|noun|Công việc và kinh doanh;Tiền bạc và mua sắm;Chính trị và xã hội
+edited|adjective|Giao tiếp và truyền thông
+editorial|noun|Giao tiếp và truyền thông
+editor|noun|Giao tiếp và truyền thông
+edit|verb|Giao tiếp và truyền thông
+educate|verb|Học tập
+educational|adjective|Học tập
+education|noun|Học tập
+educator|noun|Học tập
+election|noun|Chính trị và xã hội
+electric|adjective|Khoa học và công nghệ
+electronic|adjective|Khoa học và công nghệ
+elect|verb|Chính trị và xã hội
+embarrassed about|phrase|Cảm xúc
+embarrassing|adjective|Cảm xúc
+embassy|noun|Du lịch;Chính trị và xã hội
+emotional|adjective|Cảm xúc
+emotion|noun|Cảm xúc
+emphasise|verb|Giao tiếp và truyền thông
+employable|adjective|Công việc và kinh doanh
+employed|adjective|Công việc và kinh doanh
+employee|noun|Công việc và kinh doanh
+employer|noun|Công việc và kinh doanh
+employment|noun|Công việc và kinh doanh
+employ|verb|Công việc và kinh doanh
+empower|verb|Chính trị và xã hội
+endangered|adjective|Thiên nhiên và môi trường;Động vật
+endanger|verb|Thiên nhiên và môi trường
+ending|noun|Nghệ thuật và giải trí
+energetic|adjective|Tính cách
+energy|noun|Sức khỏe;Khoa học và công nghệ
+engine|noun|Giao thông;Khoa học và công nghệ
+enjoy doing|phrase|Cảm xúc
+enjoy yourself|phrase|Cảm xúc
+enjoyable|adjective|Cảm xúc
+enjoyment|noun|Cảm xúc
+enjoy|verb|Cảm xúc
+entertainer|noun|Nghệ thuật và giải trí
+entertaining|adjective|Nghệ thuật và giải trí
+entertainment|noun|Nghệ thuật và giải trí
+entertain|verb|Nghệ thuật và giải trí
+enthuse|verb|Cảm xúc
+enthusiasm|noun|Cảm xúc;Tính cách
+enthusiastic about|phrase|Cảm xúc
+enthusiastically|adverb|Cảm xúc
+enthusiastic|adjective|Tính cách
+enthusiast|noun|Nghệ thuật và giải trí
+entrance|noun|Nhà cửa
+environmentalist|noun|Thiên nhiên và môi trường
+environmentally|adverb|Thiên nhiên và môi trường
+environmental|adjective|Thiên nhiên và môi trường
+environment|noun|Thiên nhiên và môi trường
+equality|noun|Chính trị và xã hội
+equipment|noun|Thể thao;Khoa học và công nghệ
+equip|verb|Thể thao
+escape from|phrase|Tội phạm và pháp luật
+evening|noun|Thời gian
+ever|adverb|Thời gian
+evidence|noun|Tội phạm và pháp luật
+examination|noun|Học tập
+examiner|noun|Học tập
+exam|noun|Học tập
+exchange|noun|Tiền bạc và mua sắm
+excitedly|adverb|Cảm xúc
+excited|adjective|Cảm xúc
+excitement|noun|Cảm xúc
+excite|verb|Cảm xúc
+exciting|adjective|Cảm xúc
+excursion|noun|Du lịch
+executive|noun|Công việc và kinh doanh
+exercise|noun|Sức khỏe;Thể thao
+exhibition|noun|Nghệ thuật và giải trí
+exhibit|verb|Nghệ thuật và giải trí
+expectancy|noun|Cảm xúc
+expense account|noun phrase|Công việc và kinh doanh;Tiền bạc và mua sắm
+expenses|noun|Công việc và kinh doanh
+expense|noun|Tiền bạc và mua sắm
+expensive|adjective|Tiền bạc và mua sắm
+experienced in|phrase|Công việc và kinh doanh
+experience|noun|Công việc và kinh doanh
+experiment with|phrase|Khoa học và công nghệ
+experiment|noun|Khoa học và công nghệ
+explain something to|phrase|Giao tiếp và truyền thông
+explain to|phrase|Giao tiếp và truyền thông
+explain|verb|Học tập;Giao tiếp và truyền thông
+explanation|noun|Học tập
+export|verb|Công việc và kinh doanh;Tiền bạc và mua sắm
+expression|noun|Giao tiếp và truyền thông
+expressive|adjective|Giao tiếp và truyền thông
+express|verb|Giao tiếp và truyền thông
+extended family|noun phrase|Gia đình
+extinct|adjective|Thiên nhiên và môi trường;Động vật
+extremist|noun|Chính trị và xã hội
+eye|noun|Cơ thể và ngoại hình
+face|noun|Cơ thể và ngoại hình
+factory|noun|Công việc và kinh doanh
+fail an exam|phrase|Học tập
+failing|noun|Tính cách
+fail|verb|Học tập
+fair|adjective|Tính cách
+fake|noun|Tiền bạc và mua sắm;Tội phạm và pháp luật
+fall for|phrasal verb|Bạn bè và các mối quan hệ
+fall in love with|phrase|Bạn bè và các mối quan hệ
+fall out with|phrasal verb|Bạn bè và các mối quan hệ
+fall out|phrasal verb|Bạn bè và các mối quan hệ
+fame|noun|Nghệ thuật và giải trí
+family|noun|Gia đình
+famous for|phrase|Du lịch
+famous|adjective|Nghệ thuật và giải trí
+fare|noun|Giao thông;Tiền bạc và mua sắm
+fashion model|noun phrase|Quần áo và thời trang
+fashion show|noun phrase|Quần áo và thời trang
+fashionable|adjective|Quần áo và thời trang
+fashionably|adverb|Quần áo và thời trang
+fashion|noun|Quần áo và thời trang
+fast food|noun phrase|Ăn uống
+fast|adjective|Giao thông
+father|noun|Gia đình
+fear|noun|Cảm xúc
+feature|noun|Giao tiếp và truyền thông
+fed up with|phrase|Cảm xúc
+feed an animal|phrase|Động vật
+feed on|phrase|Động vật
+feel like|phrase|Cảm xúc
+feel pity for|phrase|Cảm xúc
+feel up to|phrasal verb|Sức khỏe
+feeling|noun|Cảm xúc
+feel|verb|Cảm xúc
+fee|noun|Tiền bạc và mua sắm
+felt|verb|Cảm xúc
+ferry|noun|Du lịch;Giao thông
+fever|noun|Sức khỏe
+fiancé|noun|Gia đình
+fiction|noun|Nghệ thuật và giải trí
+field|noun|Thiên nhiên và môi trường
+fight|verb|Tội phạm và pháp luật
+film|noun|Nghệ thuật và giải trí
+finale|noun|Nghệ thuật và giải trí
+finally|adverb|Thời gian
+final|noun|Thể thao
+finances|noun|Tiền bạc và mua sắm
+finance|noun|Tiền bạc và mua sắm
+financially|adverb|Tiền bạc và mua sắm
+financial|adjective|Tiền bạc và mua sắm
+find time to do|phrase|Thời gian
+find your way|phrase|Du lịch;Giao thông
+finger|noun|Cơ thể và ngoại hình
+firework|noun|Nghệ thuật và giải trí
+fire|verb|Công việc và kinh doanh
+firm|noun|Công việc và kinh doanh
+fish|noun|Động vật
+fit and healthy|phrase|Sức khỏe
+fitness|noun|Sức khỏe;Thể thao
+fit|adjective|Sức khỏe;Thể thao
+fit|verb|Quần áo và thời trang
+fix|noun|Sức khỏe
+fix|verb|Khoa học và công nghệ
+fizzy drink|noun phrase|Ăn uống
+flag|noun|Chính trị và xã hội
+flat|noun|Nhà cửa
+flew|verb|Giao thông
+flick through|phrasal verb|Giao tiếp và truyền thông
+flight|noun|Du lịch;Giao thông
+flood|noun|Thời tiết;Thiên nhiên và môi trường
+floor|noun|Nhà cửa
+flower|noun|Thiên nhiên và môi trường
+flown|verb|Giao thông
+flu|noun|Sức khỏe
+fly|verb|Động vật;Giao thông
+foggy|adjective|Thời tiết
+fog|noun|Thời tiết;Thiên nhiên và môi trường
+fold|verb|Quần áo và thời trang
+follow a pattern|phrase|Quần áo và thời trang
+follow a recipe|phrase|Nấu ăn
+follow a trend|phrase|Quần áo và thời trang
+follow fashion|phrase|Quần áo và thời trang
+fond of|phrase|Bạn bè và các mối quan hệ;Cảm xúc
+food|noun|Nấu ăn;Ăn uống
+foot|noun|Cơ thể và ngoại hình
+for a long time|phrase|Thời gian
+for fun|phrase|Nghệ thuật và giải trí
+for rent|phrase|Nhà cửa;Tiền bạc và mua sắm
+for sale|phrase|Tiền bạc và mua sắm
+for the money|phrase|Tiền bạc và mua sắm
+for the time being|phrase|Thời gian
+forecast|noun|Thời tiết
+forecast|verb|Thời tiết
+foreign|adjective|Du lịch;Chính trị và xã hội
+forest|noun|Thiên nhiên và môi trường
+forgave|verb|Bạn bè và các mối quan hệ
+forgery|noun|Tội phạm và pháp luật
+forger|noun|Tội phạm và pháp luật
+forge|verb|Tội phạm và pháp luật
+forgive for|phrase|Bạn bè và các mối quan hệ
+forgive somebody for|phrase|Bạn bè và các mối quan hệ
+forgiveness|noun|Bạn bè và các mối quan hệ
+forgiven|verb|Bạn bè và các mối quan hệ
+forgive|verb|Bạn bè và các mối quan hệ
+former|adjective|Thời gian
+fortune|noun|Tiền bạc và mua sắm
+free time|noun phrase|Nghệ thuật và giải trí;Thời gian
+freedom|noun|Chính trị và xã hội
+freezer|noun|Nấu ăn;Nhà cửa
+freeze|verb|Thời tiết
+freezing|adjective|Thời tiết
+fridge|noun|Nấu ăn;Nhà cửa
+friendly|adjective|Bạn bè và các mối quan hệ;Tính cách
+friendship|noun|Bạn bè và các mối quan hệ
+friend|noun|Bạn bè và các mối quan hệ
+frightened of|phrase|Cảm xúc
+frozen|adjective|Nấu ăn;Thời tiết
+froze|verb|Thời tiết
+fruit|noun|Nấu ăn;Ăn uống
+fry|verb|Nấu ăn
+fund|noun|Tiền bạc và mua sắm
+fun|noun|Cảm xúc
+future|noun|Thời gian
+gadget|noun|Khoa học và công nghệ
+gain experience|phrase|Công việc và kinh doanh
+gallery|noun|Nghệ thuật và giải trí
+game show|noun phrase|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+game|noun|Thể thao;Nghệ thuật và giải trí
+gardener|noun|Thiên nhiên và môi trường;Công việc và kinh doanh
+gardening|noun|Nhà cửa;Thiên nhiên và môi trường
+garden|noun|Nhà cửa;Thiên nhiên và môi trường
+gas|noun|Giao thông
+generation|noun|Gia đình;Chính trị và xã hội
+generous|adjective|Tính cách
+get a job|phrase|Công việc và kinh doanh
+get a joke|phrase|Nghệ thuật và giải trí
+get along with|phrasal verb|Bạn bè và các mối quan hệ
+get at|phrasal verb|Giao tiếp và truyền thông
+get away with|phrasal verb|Tội phạm và pháp luật
+get back|phrasal verb|Du lịch
+get by|phrasal verb|Tiền bạc và mua sắm
+get fit|phrase|Sức khỏe;Thể thao
+get home|phrase|Nhà cửa
+get into debt|phrase|Tiền bạc và mua sắm
+get into shape|phrase|Sức khỏe
+get in|phrasal verb|Giao thông
+get off|phrasal verb|Giao thông
+get on for|phrasal verb|Thời gian
+get on with|phrasal verb|Bạn bè và các mối quan hệ;Công việc và kinh doanh
+get on|phrasal verb|Giao thông
+get out of|phrasal verb|Giao thông
+get over|phrasal verb|Sức khỏe
+get pleasure from|phrase|Cảm xúc
+get some exercise|phrase|Sức khỏe
+get somebody down|phrasal verb|Cảm xúc
+get through|phrasal verb|Tiền bạc và mua sắm
+girlfriend|noun|Bạn bè và các mối quan hệ
+girl|noun|Gia đình
+give a description of|phrase|Cơ thể và ngoại hình
+give off|phrasal verb|Khoa học và công nghệ
+give somebody a party|phrase|Bạn bè và các mối quan hệ
+give somebody an injection|phrase|Sức khỏe
+give your opinion|phrase|Giao tiếp và truyền thông
+glad|adjective|Cảm xúc
+glass|noun|Ăn uống
+globally|adverb|Chính trị và xã hội
+global|adjective|Thiên nhiên và môi trường;Chính trị và xã hội
+globe|noun|Thiên nhiên và môi trường
+go all the way to|phrase|Giao thông
+go away|phrasal verb|Du lịch
+go back|phrasal verb|Du lịch
+go home|phrase|Nhà cửa
+go in for|phrasal verb|Thể thao
+go into|phrasal verb|Giao tiếp và truyền thông
+go mad|phrase|Cảm xúc
+go off|phrasal verb|Ăn uống
+go on a tour of|phrase|Du lịch
+go on a trip|phrase|Du lịch
+go on holiday|phrase|Du lịch
+go out for a meal|phrase|Ăn uống
+go out of fashion|phrase|Quần áo và thời trang
+go out of style|phrase|Quần áo và thời trang
+go out with|phrasal verb|Bạn bè và các mối quan hệ
+go round|phrasal verb|Bạn bè và các mối quan hệ
+go shopping|phrase|Tiền bạc và mua sắm
+go sightseeing|phrase|Du lịch
+go straight ahead|phrase|Giao thông
+go to a party|phrase|Bạn bè và các mối quan hệ;Nghệ thuật và giải trí
+go to the expense of|phrase|Tiền bạc và mua sắm
+go to work|phrase|Công việc và kinh doanh
+good for somebody|phrase|Sức khỏe
+good to|phrase|Bạn bè và các mối quan hệ
+goods|noun|Tiền bạc và mua sắm
+gossip|noun|Bạn bè và các mối quan hệ;Giao tiếp và truyền thông
+government|noun|Chính trị và xã hội
+grateful|adjective|Cảm xúc
+grate|verb|Nấu ăn
+grill|noun|Nấu ăn
+grill|verb|Nấu ăn
+ground|noun|Thiên nhiên và môi trường
+grow out of|phrasal verb|Quần áo và thời trang
+grow up|phrasal verb|Gia đình
+grower|noun|Thiên nhiên và môi trường
+grown-up|noun|Gia đình
+grown|adjective|Cơ thể và ngoại hình
+grow|verb|Thiên nhiên và môi trường
+grumpy|adjective|Tính cách
+guest|noun|Bạn bè và các mối quan hệ
+guide|verb|Du lịch
+guilty of|phrase|Tội phạm và pháp luật
+guilty|adjective|Tội phạm và pháp luật
+gun|noun|Tội phạm và pháp luật
+gym|noun|Sức khỏe;Thể thao
+hair|noun|Cơ thể và ngoại hình
+half time|noun|Thể thao
+hammer|noun|Nhà cửa
+hand down|phrasal verb|Gia đình
+hand in|phrasal verb|Học tập
+hand|noun|Cơ thể và ngoại hình
+hang up|phrasal verb|Nhà cửa;Quần áo và thời trang;Giao tiếp và truyền thông
+happily|adverb|Cảm xúc
+happiness|noun|Cảm xúc
+happy about|phrase|Cảm xúc
+happy ending|noun phrase|Nghệ thuật và giải trí
+happy to do|phrase|Cảm xúc
+happy|adjective|Cảm xúc
+harbour|noun|Du lịch;Giao thông
+hardware|noun|Khoa học và công nghệ
+harmed|adjective|Sức khỏe
+harmful|adjective|Sức khỏe;Thiên nhiên và môi trường
+harm|verb|Thiên nhiên và môi trường
+hate|verb|Cảm xúc
+hatred|noun|Cảm xúc
+have a bad voice|phrase|Nghệ thuật và giải trí
+have a bath|phrase|Cơ thể và ngoại hình;Nhà cửa
+have a day off|phrase|Công việc và kinh doanh
+have a discussion about|phrase|Giao tiếp và truyền thông
+have a drink of|phrase|Ăn uống
+have a good time|phrase|Cảm xúc;Nghệ thuật và giải trí
+have a good voice|phrase|Nghệ thuật và giải trí
+have a haircut|phrase|Cơ thể và ngoại hình
+have a job to do|phrase|Công việc và kinh doanh
+have a laugh|phrase|Nghệ thuật và giải trí
+have a lesson|phrase|Học tập
+have a lot to learn about|phrase|Học tập
+have a meal|phrase|Ăn uống
+have a new hairstyle|phrase|Cơ thể và ngoại hình;Quần áo và thời trang
+have a part in|phrase|Nghệ thuật và giải trí
+have a party|phrase|Bạn bè và các mối quan hệ;Nghệ thuật và giải trí
+have a shower|phrase|Cơ thể và ngoại hình;Nhà cửa
+have a talent for|phrase|Nghệ thuật và giải trí
+have an accident|phrase|Giao thông
+have an appointment|phrase|Sức khỏe
+have an argument with|phrase|Bạn bè và các mối quan hệ;Giao tiếp và truyền thông
+have an injection|phrase|Sức khỏe
+have an interview|phrase|Công việc và kinh doanh
+have bad taste in|phrase|Quần áo và thời trang
+have enough money to do|phrase|Tiền bạc và mua sắm
+have enough of|phrase|Cảm xúc
+have experience in|phrase|Công việc và kinh doanh
+have fun|phrase|Nghệ thuật và giải trí
+have good taste in|phrase|Quần áo và thời trang
+have homework to do|phrase|Học tập
+have on|phrasal verb|Quần áo và thời trang
+have respect for|phrase|Bạn bè và các mối quan hệ
+have style|phrase|Quần áo và thời trang
+have the courage to do|phrase|Tính cách
+have work to do|phrase|Công việc và kinh doanh
+head for|phrase|Giao thông
+head over heels in love|phrase|Bạn bè và các mối quan hệ
+heading|noun|Giao tiếp và truyền thông
+headline|noun|Giao tiếp và truyền thông
+head|noun|Cơ thể và ngoại hình
+health care|noun phrase|Sức khỏe
+health centre|noun phrase|Sức khỏe
+health food|noun phrase|Sức khỏe;Ăn uống
+healthy|adjective|Sức khỏe
+health|noun|Sức khỏe
+hear a joke|phrase|Nghệ thuật và giải trí
+hear about|phrase|Giao tiếp và truyền thông
+hear from|phrase|Giao tiếp và truyền thông
+hear the news|phrase|Giao tiếp và truyền thông
+heart|noun|Cơ thể và ngoại hình
+heatwave|noun|Thời tiết
+heat|noun|Thời tiết
+heavy shower|noun phrase|Thời tiết
+helpful|adjective|Tính cách
+helping|noun|Ăn uống
+help|verb|Bạn bè và các mối quan hệ
+heroic|adjective|Tính cách
+heroine|noun|Nghệ thuật và giải trí
+hero|noun|Nghệ thuật và giải trí
+high school|noun phrase|Học tập
+historian|noun|Chính trị và xã hội
+historic|adjective|Chính trị và xã hội
+history|noun|Học tập;Chính trị và xã hội
+hob|noun|Nấu ăn;Nhà cửa
+hold on|phrase|Giao tiếp và truyền thông
+hold up|phrasal verb|Tội phạm và pháp luật
+holiday|noun|Du lịch
+home-grown|adjective|Nấu ăn;Thiên nhiên và môi trường
+home|noun|Gia đình;Nhà cửa
+honesty|noun|Tính cách
+honest|adjective|Tính cách
+hooligan|noun|Tội phạm và pháp luật
+hope|verb|Cảm xúc
+horse|noun|Động vật
+hospital|noun|Sức khỏe
+hotel|noun|Du lịch
+hot|adjective|Thời tiết
+hour|noun|Thời gian
+household waste|noun phrase|Nhà cửa;Thiên nhiên và môi trường
+house|noun|Nhà cửa
+humorous|adjective|Tính cách
+humourless|adjective|Tính cách
+humour|noun|Tính cách
+hungry|adjective|Ăn uống
+hurry up|phrasal verb|Thời gian
+hurt|verb|Sức khỏe
+husband|noun|Gia đình
+identity card|noun phrase|Tội phạm và pháp luật
+illegal|adjective|Tội phạm và pháp luật
+illiterate|adjective|Học tập
+illness|noun|Sức khỏe
+ill|adjective|Sức khỏe
+image|noun|Nghệ thuật và giải trí
+imagination|noun|Nghệ thuật và giải trí
+imaginative|adjective|Tính cách
+impersonal|adjective|Tính cách
+impolitely|adverb|Tính cách
+impoliteness|noun|Tính cách
+impolite|adjective|Tính cách
+import|verb|Công việc và kinh doanh;Tiền bạc và mua sắm
+imprisoned|adjective|Tội phạm và pháp luật
+imprisonment|noun|Tội phạm và pháp luật
+imprison|verb|Tội phạm và pháp luật
+in a bad mood|phrase|Cảm xúc
+in a deep voice|phrase|Cơ thể và ngoại hình
+in a good mood|phrase|Cảm xúc
+in a high voice|phrase|Cơ thể và ngoại hình
+in a job|phrase|Công việc và kinh doanh
+in a low voice|phrase|Cơ thể và ngoại hình
+in a mess|phrase|Nhà cửa
+in advance|phrase|Thời gian
+in business|phrase|Công việc và kinh doanh
+in cash|phrase|Tiền bạc và mua sắm
+in charge of|phrase|Công việc và kinh doanh
+in common|phrase|Bạn bè và các mối quan hệ
+in conclusion|phrase|Học tập
+in contact with|phrase|Bạn bè và các mối quan hệ;Giao tiếp và truyền thông
+in debt|phrase|Tiền bạc và mua sắm
+in demand|phrase|Tiền bạc và mua sắm
+in disguise|phrase|Cơ thể và ngoại hình;Quần áo và thời trang
+in fashion|phrase|Quần áo và thời trang
+in good health|phrase|Sức khỏe
+in height|phrase|Cơ thể và ngoại hình
+in love with|phrase|Bạn bè và các mối quan hệ;Cảm xúc
+in poor health|phrase|Sức khỏe
+in response to|phrase|Giao tiếp và truyền thông
+in shape|phrase|Sức khỏe;Thể thao
+in silence|phrase|Giao tiếp và truyền thông
+in style|phrase|Quần áo và thời trang
+in tears|phrase|Cảm xúc
+in the beginning|phrase|Thời gian
+in the direction of|phrase|Giao thông
+in the end|phrase|Thời gian
+in the future|phrase|Thời gian
+in the mood for|phrase|Cảm xúc
+in the news|phrase|Giao tiếp và truyền thông
+in the right mood|phrase|Cảm xúc
+in this direction|phrase|Giao thông
+in time for|phrase|Thời gian
+in time|phrase|Thời gian
+in touch with|phrase|Bạn bè và các mối quan hệ;Giao tiếp và truyền thông
+in your teens|phrase|Gia đình
+income|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+incorrect|adjective|Học tập
+indecisive|adjective|Tính cách
+independent of|phrase|Bạn bè và các mối quan hệ
+independent|adjective|Tính cách
+indirect|adjective|Giao thông
+industrial waste|noun phrase|Thiên nhiên và môi trường
+industrially|adverb|Công việc và kinh doanh
+industrial|adjective|Công việc và kinh doanh
+industriously|adverb|Công việc và kinh doanh
+industrious|adjective|Tính cách;Công việc và kinh doanh
+industry|noun|Công việc và kinh doanh
+inexpensively|adverb|Tiền bạc và mua sắm
+inexpensive|adjective|Tiền bạc và mua sắm
+infection|noun|Sức khỏe
+inform about|phrase|Giao tiếp và truyền thông
+inform somebody of|phrase|Giao tiếp và truyền thông
+inform somebody that|phrase|Giao tiếp và truyền thông
+information about|phrase|Giao tiếp và truyền thông
+information|noun|Giao tiếp và truyền thông
+informative|adjective|Giao tiếp và truyền thông
+inform|verb|Giao tiếp và truyền thông
+ingredient|noun|Nấu ăn
+inhabitant|noun|Chính trị và xã hội
+inhabit|verb|Thiên nhiên và môi trường;Động vật
+inject something into|phrase|Sức khỏe
+injection|noun|Sức khỏe
+inject|verb|Sức khỏe
+injured|adjective|Sức khỏe
+injure|verb|Sức khỏe
+injuries|noun|Sức khỏe
+injury|noun|Sức khỏe
+innocent|adjective|Tội phạm và pháp luật
+insect|noun|Động vật
+insecurity|noun|Cảm xúc
+instruction|noun|Học tập
+instructor|noun|Học tập
+instruct|verb|Học tập
+insult|verb|Bạn bè và các mối quan hệ;Giao tiếp và truyền thông
+intelligence|noun|Tính cách;Học tập
+intelligent|adjective|Tính cách;Học tập
+intensely|adverb|Cảm xúc
+interested in|phrase|Cảm xúc
+interest|noun|Cảm xúc
+international|adjective|Chính trị và xã hội
+internet|noun|Khoa học và công nghệ;Giao tiếp và truyền thông
+interrupt|verb|Giao tiếp và truyền thông
+interval|noun|Nghệ thuật và giải trí
+interview|noun|Công việc và kinh doanh
+introduce|verb|Bạn bè và các mối quan hệ;Khoa học và công nghệ
+introduction|noun|Bạn bè và các mối quan hệ
+introductory|adjective|Học tập
+invader|noun|Chính trị và xã hội
+invade|verb|Chính trị và xã hội
+invariably|adverb|Thời gian
+invasion|noun|Chính trị và xã hội
+invent|verb|Khoa học và công nghệ
+investigate|verb|Tội phạm và pháp luật
+investigation|noun|Tội phạm và pháp luật
+investigator|noun|Tội phạm và pháp luật
+investment|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+investor|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+invest|verb|Công việc và kinh doanh;Tiền bạc và mua sắm
+invite somebody to do|phrase|Bạn bè và các mối quan hệ
+invite to|phrase|Bạn bè và các mối quan hệ
+invite|verb|Bạn bè và các mối quan hệ
+irresponsibility|noun|Tính cách
+irresponsible|adjective|Tính cách
+irresponsibly|adverb|Tính cách
+it takes courage to do|phrase|Tính cách
+it's a pity that|phrase|Cảm xúc
+it's high time|phrase|Thời gian
+jealous of|phrase|Bạn bè và các mối quan hệ;Cảm xúc
+jealously|adverb|Bạn bè và các mối quan hệ;Cảm xúc
+jealousy|noun|Bạn bè và các mối quan hệ;Cảm xúc
+jealous|adjective|Bạn bè và các mối quan hệ;Cảm xúc;Tính cách
+jewellery|noun|Quần áo và thời trang
+job interview|noun phrase|Công việc và kinh doanh
+job|noun|Công việc và kinh doanh
+jogger|noun|Thể thao
+jogging|noun|Sức khỏe;Thể thao
+jog|verb|Sức khỏe;Thể thao
+join in|phrasal verb|Thể thao
+joke with|phrase|Bạn bè và các mối quan hệ
+joke|noun|Nghệ thuật và giải trí
+journalism|noun|Giao tiếp và truyền thông
+journalistic|adjective|Giao tiếp và truyền thông
+journalist|noun|Công việc và kinh doanh;Giao tiếp và truyền thông
+journal|noun|Giao tiếp và truyền thông
+journey|noun|Du lịch
+judge|noun|Tội phạm và pháp luật
+juice|noun|Ăn uống
+junk food|noun phrase|Sức khỏe;Ăn uống
+jury|noun|Tội phạm và pháp luật
+justice|noun|Tội phạm và pháp luật;Chính trị và xã hội
+keen on|phrase|Cảm xúc
+keen to do|phrase|Cảm xúc
+keep fit|phrase|Sức khỏe;Thể thao
+keep in shape|phrase|Sức khỏe
+keep up with|phrasal verb|Giao thông
+kettle|noun|Nấu ăn;Nhà cửa
+key|noun|Nhà cửa
+kid|noun|Gia đình
+kill|verb|Tội phạm và pháp luật
+kind to|phrase|Bạn bè và các mối quan hệ
+kindly|adverb|Tính cách
+kindness|noun|Bạn bè và các mối quan hệ;Tính cách
+kind|adjective|Tính cách
+kitchen|noun|Nấu ăn;Nhà cửa
+knock out|phrasal verb|Thể thao
+knowledgeable|adjective|Tính cách;Học tập
+knowledge|noun|Học tập
+laboratory|noun|Khoa học và công nghệ
+lake|noun|Thiên nhiên và môi trường
+lamp|noun|Nhà cửa
+land|noun|Thiên nhiên và môi trường
+language|noun|Học tập;Giao tiếp và truyền thông
+laptop|noun|Khoa học và công nghệ
+late for|phrase|Giao thông;Thời gian
+later|adverb|Thời gian
+late|adjective|Thời gian
+laugh about|phrase|Cảm xúc
+laugh at|phrase|Cảm xúc
+laugh out loud|phrase|Cảm xúc
+laugh|verb|Cảm xúc
+lawful|adjective|Tội phạm và pháp luật
+lawyer|noun|Công việc và kinh doanh;Tội phạm và pháp luật
+law|noun|Tội phạm và pháp luật;Chính trị và xã hội
+lay the table|phrase|Ăn uống;Nhà cửa
+lazy|adjective|Tính cách
+leader|noun|Công việc và kinh doanh;Chính trị và xã hội
+learn about|phrase|Học tập
+learn by doing|phrase|Học tập
+learn how to do|phrase|Học tập
+learn to do|phrase|Học tập
+learn|verb|Học tập
+leave home|phrase|Nhà cửa
+left-handed|adjective|Cơ thể và ngoại hình
+legal to do|phrase|Tội phạm và pháp luật
+legal|adjective|Tội phạm và pháp luật
+leg|noun|Cơ thể và ngoại hình
+leisure time|noun phrase|Nghệ thuật và giải trí;Thời gian
+lend something to|phrase|Tiền bạc và mua sắm
+lend to|phrase|Tiền bạc và mua sắm
+lend|verb|Tiền bạc và mua sắm
+lesson|noun|Học tập
+let down|phrasal verb|Bạn bè và các mối quan hệ
+let off|phrasal verb|Tội phạm và pháp luật
+letter of complaint|noun phrase|Công việc và kinh doanh;Giao tiếp và truyền thông
+letter|noun|Giao tiếp và truyền thông
+liar|noun|Tính cách
+lie down|phrasal verb|Cơ thể và ngoại hình
+light shower|noun phrase|Thời tiết
+lightning|noun|Thời tiết;Thiên nhiên và môi trường
+like doing|phrase|Cảm xúc
+likeable|adjective|Bạn bè và các mối quan hệ;Tính cách
+likeness|noun|Cơ thể và ngoại hình
+like|verb|Cảm xúc
+liking|noun|Cảm xúc
+listen to|phrase|Nghệ thuật và giải trí
+listen|verb|Giao tiếp và truyền thông
+literacy|noun|Học tập
+literate|adjective|Học tập
+literature|noun|Nghệ thuật và giải trí;Học tập
+litter|noun|Thiên nhiên và môi trường
+litter|verb|Thiên nhiên và môi trường
+live at|phrase|Nhà cửa
+live here|phrase|Nhà cửa
+live in|phrase|Nhà cửa
+live on|phrasal verb|Tiền bạc và mua sắm
+live on|phrase|Tiền bạc và mua sắm
+live|verb|Nhà cửa
+local|adjective|Chính trị và xã hội
+log off|phrasal verb|Khoa học và công nghệ
+log on|phrasal verb|Khoa học và công nghệ
+long for|phrase|Cảm xúc
+long to do|phrase|Cảm xúc
+look after|phrasal verb|Gia đình
+look at the view|phrase|Thiên nhiên và môi trường;Du lịch
+look down on|phrasal verb|Bạn bè và các mối quan hệ
+look forward to doing|phrase|Cảm xúc
+look into|phrasal verb|Tội phạm và pháp luật
+look round|phrasal verb|Du lịch;Tiền bạc và mua sắm
+look up to|phrasal verb|Bạn bè và các mối quan hệ
+look up|phrasal verb|Học tập
+look|noun|Cơ thể và ngoại hình
+loose|adjective|Quần áo và thời trang
+lose an argument|phrase|Giao tiếp và truyền thông
+lose your way|phrase|Du lịch;Giao thông
+lose|verb|Thể thao
+loss|noun|Thể thao
+lost|adjective|Du lịch
+love doing|phrase|Cảm xúc
+love to do|phrase|Cảm xúc
+love|verb|Bạn bè và các mối quan hệ;Cảm xúc
+loving|adjective|Bạn bè và các mối quan hệ;Tính cách
+loyal|adjective|Bạn bè và các mối quan hệ;Tính cách
+luggage|noun|Du lịch
+lunch break|noun phrase|Ăn uống;Công việc và kinh doanh
+lunch|noun|Ăn uống
+luxuriously|adverb|Tiền bạc và mua sắm
+luxurious|adjective|Tiền bạc và mua sắm
+luxury|noun|Tiền bạc và mua sắm
+machinery|noun|Khoa học và công nghệ
+machine|noun|Khoa học và công nghệ
+mad about|phrase|Cảm xúc
+magazine|noun|Giao tiếp và truyền thông
+magic|noun|Nghệ thuật và giải trí
+maintain|verb|Nhà cửa
+maintenance|noun|Nhà cửa
+make a comment about|phrase|Giao tiếp và truyền thông
+make a complaint|phrase|Công việc và kinh doanh;Giao tiếp và truyền thông
+make a fuss about|phrase|Cảm xúc
+make a joke|phrase|Nghệ thuật và giải trí
+make a mess|phrase|Nhà cửa
+make a note of|phrase|Học tập
+make a phone call|phrase|Giao tiếp và truyền thông
+make a profit|phrase|Công việc và kinh doanh;Tiền bạc và mua sắm
+make a suggestion|phrase|Giao tiếp và truyền thông
+make an appointment|phrase|Sức khỏe
+make for|phrasal verb|Giao thông
+make friends with|phrase|Bạn bè và các mối quan hệ
+make fun of|phrase|Bạn bè và các mối quan hệ
+make money|phrase|Công việc và kinh doanh;Tiền bạc và mua sắm
+make off|phrasal verb|Tội phạm và pháp luật
+make out|phrasal verb|Tiền bạc và mua sắm
+make redundant|phrase|Công việc và kinh doanh
+make somebody a drink|phrase|Nấu ăn
+make somebody a promise|phrase|Bạn bè và các mối quan hệ
+make time for|phrase|Thời gian
+make up|phrasal verb|Bạn bè và các mối quan hệ
+make your fortune|phrase|Tiền bạc và mua sắm
+make your way home|phrase|Nhà cửa
+make your way|phrase|Giao thông
+make yourself at home|phrase|Nhà cửa
+mammal|noun|Động vật
+management|noun|Công việc và kinh doanh
+manager|noun|Công việc và kinh doanh
+manage|verb|Công việc và kinh doanh
+managing|adjective|Công việc và kinh doanh
+manufacture|verb|Công việc và kinh doanh
+market|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+mark|verb|Học tập
+marriage|noun|Gia đình
+married to|phrase|Gia đình;Bạn bè và các mối quan hệ
+married|adjective|Gia đình;Bạn bè và các mối quan hệ
+marry|verb|Gia đình;Bạn bè và các mối quan hệ
+match|verb|Quần áo và thời trang
+meal|noun|Nấu ăn;Ăn uống
+measurement|noun|Khoa học và công nghệ
+measure|verb|Khoa học và công nghệ
+medallion|noun|Quần áo và thời trang
+medallist|noun|Thể thao
+medal|noun|Thể thao
+media|noun|Giao tiếp và truyền thông
+medical|adjective|Sức khỏe
+medicine|noun|Sức khỏe
+meeting|noun|Công việc và kinh doanh
+meet|verb|Bạn bè và các mối quan hệ
+memorial|adjective|Chính trị và xã hội
+memorise|verb|Học tập
+memory|noun|Học tập
+mental|adjective|Sức khỏe
+mention|verb|Giao tiếp và truyền thông
+menu|noun|Ăn uống
+message|noun|Giao tiếp và truyền thông
+met|verb|Bạn bè và các mối quan hệ
+mild|adjective|Thời tiết
+military|adjective|Chính trị và xã hội
+milk|noun|Nấu ăn;Ăn uống
+minute|noun|Thời gian
+miserable|adjective|Cảm xúc
+miss|verb|Bạn bè và các mối quan hệ;Cảm xúc;Giao thông
+mist|noun|Thời tiết
+misunderstanding|noun|Giao tiếp và truyền thông
+mixer|noun|Nấu ăn
+mixture|noun|Nấu ăn
+mix|verb|Nấu ăn
+model|noun|Quần áo và thời trang
+modern art|noun phrase|Nghệ thuật và giải trí
+modern|adjective|Thời gian
+moment|noun|Thời gian
+money|noun|Tiền bạc và mua sắm
+monster|noun|Nghệ thuật và giải trí
+month|noun|Thời gian
+mood|noun|Cảm xúc
+morning|noun|Thời gian
+mother|noun|Gia đình
+motor|noun|Khoa học và công nghệ
+mouth|noun|Cơ thể và ngoại hình
+move in|phrasal verb|Nhà cửa
+movie|noun|Nghệ thuật và giải trí
+murderer|noun|Tội phạm và pháp luật
+murder|noun|Tội phạm và pháp luật
+musical|adjective|Nghệ thuật và giải trí
+musician|noun|Nghệ thuật và giải trí
+music|noun|Nghệ thuật và giải trí
+nail|noun|Nhà cửa
+name after|phrasal verb|Gia đình
+nationality|noun|Chính trị và xã hội
+national|adjective|Chính trị và xã hội
+nation|noun|Chính trị và xã hội
+native|adjective|Chính trị và xã hội
+natural|adjective|Thiên nhiên và môi trường
+nature|noun|Thiên nhiên và môi trường
+naughty|adjective|Tính cách
+negotiate|verb|Công việc và kinh doanh
+neighbourhood|noun|Bạn bè và các mối quan hệ;Nhà cửa
+neighbourly|adjective|Bạn bè và các mối quan hệ;Tính cách
+neighbour|noun|Bạn bè và các mối quan hệ;Nhà cửa
+nerve|noun|Tính cách
+nervous about|phrase|Cảm xúc
+nervously|adverb|Cảm xúc
+nervousness|noun|Cảm xúc
+nervous|adjective|Cảm xúc
+network|noun|Khoa học và công nghệ
+never|adverb|Thời gian
+newsflash|noun|Giao tiếp và truyền thông
+newspaper|noun|Giao tiếp và truyền thông
+news|noun|Giao tiếp và truyền thông
+next|adjective|Thời gian
+night|noun|Thời gian
+nose|noun|Cơ thể và ngoại hình
+note something down|phrase|Học tập
+note|noun|Giao tiếp và truyền thông
+novel|noun|Nghệ thuật và giải trí
+now|adverb|Thời gian
+nuclear family|noun phrase|Gia đình
+obedience|noun|Tính cách
+obediently|adverb|Tính cách
+obedient|adjective|Tính cách
+obey|verb|Tội phạm và pháp luật
+observation|noun|Khoa học và công nghệ
+observe|verb|Khoa học và công nghệ
+occupation|noun|Công việc và kinh doanh
+off duty|phrase|Công việc và kinh doanh
+offence|noun|Tội phạm và pháp luật
+offender|noun|Tội phạm và pháp luật
+offend|verb|Cảm xúc
+offensive|adjective|Tính cách
+offer|noun|Tiền bạc và mua sắm
+officer|noun|Chính trị và xã hội
+office|noun|Công việc và kinh doanh
+official|adjective|Chính trị và xã hội
+often|adverb|Thời gian
+oil|noun|Nấu ăn
+old|adjective|Cơ thể và ngoại hình
+on TV|phrase|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+on a diet|phrase|Sức khỏe;Ăn uống
+on board|phrase|Du lịch;Giao thông
+on business|phrase|Công việc và kinh doanh
+on duty|phrase|Công việc và kinh doanh
+on foot|phrase|Giao thông
+on holiday|phrase|Du lịch
+on occasion|phrase|Thời gian
+on schedule|phrase|Giao thông;Thời gian
+on show|phrase|Nghệ thuật và giải trí
+on stage|phrase|Nghệ thuật và giải trí
+on strike|phrase|Công việc và kinh doanh
+on the coast|phrase|Thiên nhiên và môi trường;Du lịch
+on the first floor|phrase|Nhà cửa
+on the floor|phrase|Nhà cửa
+on the ground floor|phrase|Nhà cửa
+on the internet|phrase|Khoa học và công nghệ;Giao tiếp và truyền thông
+on the losing side|phrase|Thể thao
+on the news|phrase|Giao tiếp và truyền thông
+on the phone|phrase|Giao tiếp và truyền thông
+on the radio|phrase|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+on the stage|phrase|Nghệ thuật và giải trí
+on the way|phrase|Du lịch;Giao thông
+on the winning side|phrase|Thể thao
+on this occasion|phrase|Thời gian
+on time|phrase|Thời gian
+on video|phrase|Nghệ thuật và giải trí
+once|adverb|Thời gian
+online|adjective|Khoa học và công nghệ;Giao tiếp và truyền thông
+operate on|phrase|Sức khỏe
+operate|verb|Sức khỏe;Khoa học và công nghệ
+operating|adjective|Sức khỏe
+operation|noun|Sức khỏe
+operator|noun|Công việc và kinh doanh;Khoa học và công nghệ
+opinion|noun|Giao tiếp và truyền thông
+opponent|noun|Thể thao
+opposing|adjective|Thể thao
+opposition|noun|Chính trị và xã hội
+orchestra|noun|Nghệ thuật và giải trí
+order|verb|Ăn uống;Tiền bạc và mua sắm
+organization|noun|Chính trị và xã hội
+originally|adverb|Thời gian
+out of danger|phrase|Sức khỏe
+out of fashion|phrase|Quần áo và thời trang
+out of order|phrase|Khoa học và công nghệ
+out of work|phrase|Công việc và kinh doanh
+oven|noun|Nấu ăn;Nhà cửa
+over the internet|phrase|Khoa học và công nghệ
+overtime|noun|Công việc và kinh doanh
+owe somebody a debt of gratitude|phrase|Bạn bè và các mối quan hệ
+owe somebody a favour|phrase|Bạn bè và các mối quan hệ
+owe|verb|Tiền bạc và mua sắm
+own|verb|Tiền bạc và mua sắm
+pack|verb|Du lịch
+page|noun|Học tập
+paid|verb|Tiền bạc và mua sắm
+painful|adjective|Sức khỏe
+painless|adjective|Sức khỏe
+painting|noun|Nghệ thuật và giải trí
+paint|verb|Nhà cửa;Nghệ thuật và giải trí
+pain|noun|Sức khỏe
+paper|noun|Học tập
+parent|noun|Gia đình
+partner|noun|Bạn bè và các mối quan hệ
+party|noun|Bạn bè và các mối quan hệ;Nghệ thuật và giải trí
+pass an exam|phrase|Học tập
+pass away|phrasal verb|Sức khỏe
+pass out|phrasal verb|Sức khỏe
+passport|noun|Du lịch
+pass|verb|Học tập
+patient|adjective|Tính cách
+patient|noun|Sức khỏe
+pattern|noun|Quần áo và thời trang
+pay a charge|phrase|Tiền bạc và mua sắm
+pay attention to|phrase|Học tập
+pay back|phrasal verb|Tiền bạc và mua sắm
+pay for|phrase|Tiền bạc và mua sắm
+pay interest|phrase|Tiền bạc và mua sắm
+pay somebody a compliment|phrase|Bạn bè và các mối quan hệ
+pay something to|phrase|Tiền bạc và mua sắm
+payable|adjective|Tiền bạc và mua sắm
+payment|noun|Tiền bạc và mua sắm
+pay|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+pay|verb|Tiền bạc và mua sắm
+peaceful|adjective|Cảm xúc
+peace|noun|Chính trị và xã hội
+pension|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+performance|noun|Nghệ thuật và giải trí
+performer|noun|Nghệ thuật và giải trí
+performing|adjective|Nghệ thuật và giải trí
+perform|verb|Nghệ thuật và giải trí
+period|noun|Thời gian
+persecute|verb|Tội phạm và pháp luật
+personality|noun|Tính cách
+persuade somebody of|phrase|Giao tiếp và truyền thông
+persuade somebody that|phrase|Giao tiếp và truyền thông
+persuade somebody to do|phrase|Giao tiếp và truyền thông
+persuade|verb|Giao tiếp và truyền thông
+pet food|noun phrase|Động vật
+phone|noun|Khoa học và công nghệ;Giao tiếp và truyền thông
+photographer|noun|Nghệ thuật và giải trí;Công việc và kinh doanh
+photographic|adjective|Nghệ thuật và giải trí
+photography|noun|Nghệ thuật và giải trí
+photograph|noun|Du lịch;Nghệ thuật và giải trí
+physical|adjective|Cơ thể và ngoại hình
+pick on|phrasal verb|Bạn bè và các mối quan hệ
+pick up|phrasal verb|Giao thông
+picture|noun|Nghệ thuật và giải trí
+pill|noun|Sức khỏe
+pitch|noun|Thể thao
+pity somebody|phrase|Cảm xúc
+place of work|noun phrase|Công việc và kinh doanh
+plain|noun|Thiên nhiên và môi trường
+plan a route|phrase|Du lịch;Giao thông
+planet|noun|Thiên nhiên và môi trường;Khoa học và công nghệ
+plant|noun|Thiên nhiên và môi trường
+plaster|noun|Sức khỏe
+plastic|noun|Khoa học và công nghệ
+plate|noun|Nấu ăn;Ăn uống
+platform|noun|Giao thông
+play a role in|phrase|Nghệ thuật và giải trí
+play something|phrase|Nghệ thuật và giải trí
+play with|phrase|Nghệ thuật và giải trí
+player|noun|Thể thao
+playful|adjective|Tính cách
+play|noun|Nghệ thuật và giải trí
+play|verb|Thể thao;Nghệ thuật và giải trí
+pleased with|phrase|Cảm xúc
+pleasure|noun|Cảm xúc
+plug in|phrasal verb|Khoa học và công nghệ
+point out|phrasal verb|Giao tiếp và truyền thông
+poisoning|noun|Sức khỏe
+poisonous|adjective|Sức khỏe;Thiên nhiên và môi trường
+poison|noun|Sức khỏe
+poison|verb|Sức khỏe;Tội phạm và pháp luật
+police|noun|Tội phạm và pháp luật
+policy|noun|Chính trị và xã hội
+politely|adverb|Tính cách
+politeness|noun|Tính cách
+polite|adjective|Tính cách
+politically|adverb|Chính trị và xã hội
+political|adjective|Chính trị và xã hội
+politician|noun|Chính trị và xã hội
+politics|noun|Chính trị và xã hội
+pollutant|noun|Thiên nhiên và môi trường
+polluted|adjective|Thiên nhiên và môi trường
+pollute|verb|Thiên nhiên và môi trường
+pollution|noun|Thiên nhiên và môi trường
+pond|noun|Thiên nhiên và môi trường
+poor|adjective|Tiền bạc và mua sắm
+popular with|phrase|Nghệ thuật và giải trí
+population|noun|Chính trị và xã hội
+pour|verb|Thời tiết
+poverty|noun|Tiền bạc và mua sắm;Chính trị và xã hội
+powerful|adjective|Chính trị và xã hội
+powerless|adjective|Chính trị và xã hội
+power|noun|Chính trị và xã hội
+practice|noun|Thể thao;Học tập
+practise medicine|phrase|Sức khỏe
+practise|verb|Thể thao;Học tập
+praise|verb|Bạn bè và các mối quan hệ
+prefect|noun|Học tập
+prefer|verb|Cảm xúc
+prepare food|phrase|Nấu ăn
+prepare|verb|Nấu ăn
+prescribe medicine|phrase|Sức khỏe
+prescription|noun|Sức khỏe
+present|noun|Bạn bè và các mối quan hệ
+preserve|verb|Thiên nhiên và môi trường
+pressure|noun|Cảm xúc
+press|noun|Giao tiếp và truyền thông
+pretty|adjective|Cơ thể và ngoại hình
+previous|adjective|Thời gian
+price increase|noun phrase|Tiền bạc và mua sắm
+price|noun|Tiền bạc và mua sắm
+primary school|noun phrase|Học tập
+print out|phrasal verb|Khoa học và công nghệ
+prisoner|noun|Tội phạm và pháp luật
+prison|noun|Tội phạm và pháp luật
+producer|noun|Công việc và kinh doanh
+production|noun|Công việc và kinh doanh
+productively|adverb|Công việc và kinh doanh
+productive|adjective|Công việc và kinh doanh
+product|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+professionally|adverb|Công việc và kinh doanh
+professional|adjective|Thể thao;Công việc và kinh doanh
+profession|noun|Công việc và kinh doanh
+professor|noun|Học tập
+profit from|phrase|Tiền bạc và mua sắm
+profit|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+programme|noun|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+program|noun|Nghệ thuật và giải trí;Khoa học và công nghệ
+progress|noun|Học tập
+project|noun|Công việc và kinh doanh
+promise somebody something|phrase|Bạn bè và các mối quan hệ
+promise that|phrase|Bạn bè và các mối quan hệ
+promise to do|phrase|Bạn bè và các mối quan hệ
+promise|verb|Bạn bè và các mối quan hệ
+promotion|noun|Công việc và kinh doanh
+pronounce|verb|Học tập;Giao tiếp và truyền thông
+proof|noun|Tội phạm và pháp luật
+property|noun|Nhà cửa
+prosecute|verb|Tội phạm và pháp luật
+protest|noun|Chính trị và xã hội
+proud of|phrase|Bạn bè và các mối quan hệ;Cảm xúc
+proud to do|phrase|Cảm xúc
+proven|adjective|Tội phạm và pháp luật
+psychological|adjective|Sức khỏe
+psychologist|noun|Sức khỏe;Khoa học và công nghệ
+psychology|noun|Sức khỏe;Khoa học và công nghệ
+public|adjective|Chính trị và xã hội
+publish|verb|Giao tiếp và truyền thông
+puddle|noun|Thời tiết;Thiên nhiên và môi trường
+pull in|phrasal verb|Giao thông
+pull out|phrasal verb|Thể thao
+pull over|phrasal verb|Giao thông
+pull through|phrasal verb|Sức khỏe
+punish for|phrase|Tội phạm và pháp luật
+pupil|noun|Học tập
+purchase|verb|Tiền bạc và mua sắm
+put away|phrasal verb|Nhà cửa
+put by|phrasal verb|Tiền bạc và mua sắm
+put off|phrasal verb|Công việc và kinh doanh;Thời gian
+put on a show|phrase|Nghệ thuật và giải trí
+put on clothes|phrase|Quần áo và thời trang
+put on make-up|phrase|Cơ thể và ngoại hình;Quần áo và thời trang
+put on|phrasal verb|Cơ thể và ngoại hình;Quần áo và thời trang;Nghệ thuật và giải trí
+put somebody on hold|phrase|Giao tiếp và truyền thông
+put through|phrasal verb|Giao tiếp và truyền thông
+put up|phrasal verb|Nhà cửa
+qualifications|noun|Học tập
+qualification|noun|Học tập;Công việc và kinh doanh
+qualified|adjective|Công việc và kinh doanh
+qualify as|phrase|Công việc và kinh doanh
+qualifying|adjective|Thể thao
+qualify|verb|Công việc và kinh doanh
+question mark|noun phrase|Học tập
+question somebody|phrase|Tội phạm và pháp luật
+question|noun|Học tập;Giao tiếp và truyền thông
+quiz show|noun phrase|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+quiz|noun|Nghệ thuật và giải trí;Học tập
+race|noun|Thể thao
+racket|noun|Thể thao
+radio|noun|Nghệ thuật và giải trí;Khoa học và công nghệ;Giao tiếp và truyền thông
+rain shower|noun phrase|Thời tiết
+rash|noun|Sức khỏe
+reach an agreement|phrase|Công việc và kinh doanh
+read out|phrasal verb|Học tập
+read|verb|Học tập
+realistic|adjective|Tính cách
+receipt|noun|Tiền bạc và mua sắm
+receive a phone call|phrase|Giao tiếp và truyền thông
+receive from|phrase|Giao tiếp và truyền thông
+recently|adverb|Thời gian
+recent|adjective|Thời gian
+recipe book|noun phrase|Nấu ăn
+recipe|noun|Nấu ăn
+recommend|verb|Giao tiếp và truyền thông
+record|verb|Nghệ thuật và giải trí
+recover from|phrase|Sức khỏe
+recovery|noun|Sức khỏe
+recover|verb|Sức khỏe
+recycle|verb|Thiên nhiên và môi trường
+referee|noun|Thể thao
+reference|noun|Giao tiếp và truyền thông
+refer|verb|Giao tiếp và truyền thông
+refund|noun|Tiền bạc và mua sắm
+region|noun|Chính trị và xã hội
+regret doing|phrase|Cảm xúc
+regret something|phrase|Cảm xúc
+regret|verb|Cảm xúc
+rehearsal|noun|Nghệ thuật và giải trí
+rehearse|verb|Nghệ thuật và giải trí
+relationship|noun|Bạn bè và các mối quan hệ
+relation|noun|Gia đình
+relative|noun|Gia đình
+religious|adjective|Chính trị và xã hội
+rely on|phrase|Bạn bè và các mối quan hệ
+remedy|noun|Sức khỏe
+rent|noun|Nhà cửa;Tiền bạc và mua sắm
+repair|verb|Nhà cửa
+reply to|phrase|Giao tiếp và truyền thông
+report|noun|Giao tiếp và truyền thông
+represent|verb|Chính trị và xã hội
+reptile|noun|Động vật
+request|verb|Giao tiếp và truyền thông
+researcher|noun|Khoa học và công nghệ
+research|noun|Học tập;Khoa học và công nghệ
+research|verb|Khoa học và công nghệ
+reserve a table|phrase|Ăn uống
+reservoir|noun|Thiên nhiên và môi trường
+residence|noun|Nhà cửa
+residential|adjective|Nhà cửa
+resident|noun|Nhà cửa;Chính trị và xã hội
+reside|verb|Nhà cửa
+resign|verb|Công việc và kinh doanh
+resort|noun|Du lịch
+resource|noun|Thiên nhiên và môi trường
+respect somebody for|phrase|Bạn bè và các mối quan hệ
+respect something|phrase|Tội phạm và pháp luật
+respect|verb|Bạn bè và các mối quan hệ
+respond|verb|Giao tiếp và truyền thông
+response|noun|Giao tiếp và truyền thông
+responsibility|noun|Công việc và kinh doanh
+responsible|adjective|Tính cách
+responsibly|adverb|Tính cách
+rest|verb|Sức khỏe
+result|noun|Học tập
+retired|adjective|Công việc và kinh doanh
+retirement|noun|Công việc và kinh doanh
+retire|verb|Công việc và kinh doanh
+retrain|verb|Công việc và kinh doanh
+reuse|verb|Thiên nhiên và môi trường
+review|noun|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+revise|verb|Học tập
+revision|noun|Học tập
+revolutionary|adjective|Khoa học và công nghệ
+revolution|noun|Chính trị và xã hội
+rhythm|noun|Nghệ thuật và giải trí
+rich|adjective|Tiền bạc và mua sắm
+ride|verb|Động vật;Giao thông
+right|noun|Tội phạm và pháp luật;Chính trị và xã hội
+ring|noun|Thể thao
+rink|noun|Thể thao
+road|noun|Giao thông
+roar with laughter|phrase|Cảm xúc
+roast|verb|Nấu ăn
+robbery|noun|Tội phạm và pháp luật
+robber|noun|Tội phạm và pháp luật
+rob|verb|Tội phạm và pháp luật
+rock|noun|Thiên nhiên và môi trường
+rod|noun|Thể thao
+role|noun|Nghệ thuật và giải trí
+romantic|adjective|Bạn bè và các mối quan hệ;Tính cách
+roof|noun|Nhà cửa
+room|noun|Nhà cửa
+rub out|phrasal verb|Học tập
+rubbish|noun|Thiên nhiên và môi trường
+rude|adjective|Tính cách
+rumour|noun|Giao tiếp và truyền thông
+run a bath|phrase|Nhà cửa
+run into|phrasal verb|Bạn bè và các mối quan hệ
+run over|phrasal verb|Giao thông
+run|verb|Giao thông;Thể thao
+rural|adjective|Thiên nhiên và môi trường;Chính trị và xã hội
+sack|verb|Công việc và kinh doanh
+sad|adjective|Cảm xúc
+sail through|phrasal verb|Học tập
+sailing|noun|Thể thao
+sailor|noun|Giao thông
+sail|verb|Du lịch;Giao thông
+salary|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+sale|noun|Tiền bạc và mua sắm
+salty|adjective|Nấu ăn;Ăn uống
+salt|noun|Nấu ăn;Ăn uống
+sang|verb|Nghệ thuật và giải trí
+satellite|noun|Khoa học và công nghệ
+saucer|noun|Ăn uống
+save for|phrase|Tiền bạc và mua sắm
+save money|phrase|Tiền bạc và mua sắm
+save time|phrase|Thời gian
+save up for|phrasal verb|Tiền bạc và mua sắm
+save|verb|Tiền bạc và mua sắm
+say something to|phrase|Giao tiếp và truyền thông
+say that|phrase|Giao tiếp và truyền thông
+saying|noun|Giao tiếp và truyền thông
+say|verb|Giao tiếp và truyền thông
+scared of|phrase|Cảm xúc
+scenery|noun|Thiên nhiên và môi trường;Du lịch
+scene|noun|Nghệ thuật và giải trí
+schedule|noun|Công việc và kinh doanh;Thời gian
+scholarly|adjective|Học tập
+scholarship|noun|Học tập
+scholar|noun|Học tập
+scholastic|adjective|Học tập
+school trip|noun phrase|Du lịch;Học tập
+school|noun|Học tập
+science|noun|Học tập;Khoa học và công nghệ
+scientifically|adverb|Khoa học và công nghệ
+scientific|adjective|Khoa học và công nghệ
+scientist|noun|Công việc và kinh doanh;Khoa học và công nghệ
+score|noun|Thể thao;Học tập
+score|verb|Thể thao
+screen|noun|Khoa học và công nghệ
+season|noun|Thời tiết;Thời gian
+sea|noun|Thiên nhiên và môi trường
+secondary school|noun phrase|Học tập
+second|noun|Thời gian
+security|noun|Tội phạm và pháp luật
+see a play|phrase|Nghệ thuật và giải trí
+see off|phrasal verb|Du lịch
+see the sights|phrase|Du lịch
+seller|noun|Tiền bạc và mua sắm
+sell|verb|Tiền bạc và mua sắm
+send off|phrasal verb|Thể thao
+send somebody something|phrase|Giao tiếp và truyền thông
+send something to|phrase|Giao tiếp và truyền thông
+send to|phrase|Giao tiếp và truyền thông
+sense of humour|noun phrase|Tính cách
+sense of sight|noun phrase|Cơ thể và ngoại hình
+sense of taste|noun phrase|Cơ thể và ngoại hình;Ăn uống
+sense|noun|Cơ thể và ngoại hình
+sensible|adjective|Tính cách
+sensitive|adjective|Tính cách
+sentence|verb|Tội phạm và pháp luật
+series|noun|Nghệ thuật và giải trí
+servant|noun|Nhà cửa
+serve food|phrase|Nấu ăn;Ăn uống
+serve|verb|Ăn uống
+service|noun|Tiền bạc và mua sắm
+set a trend|phrase|Quần áo và thời trang
+set in|phrasal verb|Thời tiết
+set off|phrasal verb|Du lịch
+set out|phrasal verb|Du lịch
+set the table|phrase|Ăn uống;Nhà cửa
+set up|phrasal verb|Công việc và kinh doanh
+settle down|phrasal verb|Gia đình
+share with|phrase|Bạn bè và các mối quan hệ
+share|verb|Bạn bè và các mối quan hệ
+shooting|noun|Tội phạm và pháp luật
+shoot|verb|Tội phạm và pháp luật
+shopping centre|noun phrase|Tiền bạc và mua sắm
+short of money|phrase|Tiền bạc và mua sắm
+short|adjective|Cơ thể và ngoại hình
+shot|noun|Tội phạm và pháp luật
+shoulder|noun|Cơ thể và ngoại hình
+show business|noun phrase|Nghệ thuật và giải trí
+show off|phrasal verb|Tính cách
+show round|phrasal verb|Du lịch
+shower|noun|Thời tiết
+shut up|phrasal verb|Giao tiếp và truyền thông
+shy|adjective|Tính cách
+side with|phrase|Bạn bè và các mối quan hệ
+sight|noun|Du lịch
+signal|noun|Giao tiếp và truyền thông
+silence|noun|Giao tiếp và truyền thông
+silk|noun|Quần áo và thời trang
+since|preposition|Thời gian
+singer|noun|Nghệ thuật và giải trí
+singing|noun|Nghệ thuật và giải trí
+single-parent family|noun phrase|Gia đình
+single|adjective|Gia đình
+sing|verb|Nghệ thuật và giải trí
+sister|noun|Gia đình
+sit an exam|phrase|Học tập
+sit down|phrasal verb|Cơ thể và ngoại hình
+skill|noun|Học tập
+skin|noun|Cơ thể và ngoại hình
+sleep|verb|Cơ thể và ngoại hình;Sức khỏe
+sleeve|noun|Quần áo và thời trang
+slice|verb|Nấu ăn
+slim|adjective|Cơ thể và ngoại hình
+slow down|phrasal verb|Giao thông
+small business|noun phrase|Công việc và kinh doanh
+smart|adjective|Tính cách
+smile at|phrase|Cảm xúc
+smile|noun|Cảm xúc;Cơ thể và ngoại hình
+smog|noun|Thời tiết;Thiên nhiên và môi trường
+smoke|noun|Thiên nhiên và môi trường
+snow|noun|Thời tiết
+social|adjective|Chính trị và xã hội
+society|noun|Chính trị và xã hội
+soft drink|noun phrase|Ăn uống
+software|noun|Khoa học và công nghệ
+solar system|noun phrase|Thiên nhiên và môi trường;Khoa học và công nghệ
+solicitor|noun|Tội phạm và pháp luật
+sometimes|adverb|Thời gian
+song|noun|Nghệ thuật và giải trí
+son|noun|Gia đình
+soon|adverb|Thời gian
+sore|adjective|Sức khỏe
+sorry about|phrase|Cảm xúc
+sour|adjective|Nấu ăn;Ăn uống
+souvenir|noun|Du lịch
+spare time|noun phrase|Nghệ thuật và giải trí;Thời gian
+speak up|phrasal verb|Giao tiếp và truyền thông
+speaker|noun|Học tập;Giao tiếp và truyền thông
+speak|verb|Giao tiếp và truyền thông
+specialise in|phrase|Công việc và kinh doanh
+species|noun|Thiên nhiên và môi trường;Động vật
+spectator|noun|Thể thao
+speech|noun|Giao tiếp và truyền thông
+speed limit|noun phrase|Giao thông
+spend a fortune|phrase|Tiền bạc và mua sắm
+spend money on|phrase|Tiền bạc và mua sắm
+spend on|phrase|Tiền bạc và mua sắm
+spend something on|phrase|Tiền bạc và mua sắm
+spend time doing|phrase|Thời gian
+spend time on|phrase|Thời gian
+spend|verb|Tiền bạc và mua sắm
+spicy|adjective|Nấu ăn;Ăn uống
+split up|phrasal verb|Bạn bè và các mối quan hệ
+spoken|verb|Giao tiếp và truyền thông
+spoke|verb|Giao tiếp và truyền thông
+sport|noun|Thể thao
+spring|noun|Thời tiết;Thời gian
+staff|noun|Công việc và kinh doanh
+stage|noun|Nghệ thuật và giải trí
+stairs|noun|Nhà cửa
+stand in for|phrasal verb|Công việc và kinh doanh
+stand up for|phrasal verb|Bạn bè và các mối quan hệ
+stand up|phrasal verb|Cơ thể và ngoại hình
+star in a play|phrase|Nghệ thuật và giải trí
+start a family|phrase|Gia đình
+star|noun|Thiên nhiên và môi trường;Nghệ thuật và giải trí
+statement|noun|Giao tiếp và truyền thông
+station|noun|Giao thông
+stay at home|phrase|Gia đình;Nhà cửa
+stay friends with|phrase|Bạn bè và các mối quan hệ
+stay|verb|Du lịch
+steal the show|phrase|Nghệ thuật và giải trí
+steal|verb|Tội phạm và pháp luật
+stick|noun|Thể thao
+still|adverb|Thời gian
+stir|verb|Nấu ăn
+stock|noun|Tiền bạc và mua sắm
+store|noun|Tiền bạc và mua sắm
+story|noun|Nghệ thuật và giải trí
+stranger|noun|Bạn bè và các mối quan hệ
+street|noun|Giao thông
+strength|noun|Cơ thể và ngoại hình;Sức khỏe
+stress|noun|Cảm xúc;Sức khỏe
+stretch|verb|Cơ thể và ngoại hình
+strike|noun|Công việc và kinh doanh;Chính trị và xã hội
+strip|verb|Quần áo và thời trang
+strong|adjective|Cơ thể và ngoại hình
+student|noun|Học tập
+studious|adjective|Tính cách;Học tập
+study for|phrase|Học tập
+study medicine|phrase|Sức khỏe;Học tập
+study|noun|Học tập
+study|verb|Học tập
+style|noun|Quần áo và thời trang
+stylishly|adverb|Quần áo và thời trang
+stylishness|noun|Quần áo và thời trang
+stylish|adjective|Quần áo và thời trang
+stylist|noun|Cơ thể và ngoại hình;Quần áo và thời trang
+subject|noun|Học tập
+suburban|adjective|Chính trị và xã hội
+suffer from|phrase|Sức khỏe
+suffer something|phrase|Sức khỏe
+suffer|verb|Sức khỏe
+sugar|noun|Nấu ăn;Ăn uống
+suggestion|noun|Giao tiếp và truyền thông
+suggest|verb|Giao tiếp và truyền thông
+suit|noun|Quần áo và thời trang
+suit|verb|Quần áo và thời trang
+summer|noun|Thời tiết;Thời gian
+sung|verb|Nghệ thuật và giải trí
+sunny|adjective|Thời tiết
+sunshine|noun|Thời tiết
+sun|noun|Thời tiết;Thiên nhiên và môi trường
+sun|verb|Du lịch
+supervise|verb|Công việc và kinh doanh
+supervision|noun|Công việc và kinh doanh
+supervisor|noun|Công việc và kinh doanh
+supply|noun|Tiền bạc và mua sắm
+support|verb|Bạn bè và các mối quan hệ;Tiền bạc và mua sắm
+surf the internet|phrase|Khoa học và công nghệ
+surgeon|noun|Sức khỏe;Công việc và kinh doanh
+surgery|noun|Sức khỏe
+surgically|adverb|Sức khỏe
+surgical|adjective|Sức khỏe
+surprised at|phrase|Cảm xúc
+surprised|adjective|Cảm xúc
+surprise|noun|Cảm xúc
+surprise|verb|Cảm xúc
+surprising|adjective|Cảm xúc
+surroundings|noun|Thiên nhiên và môi trường
+suspect|noun|Tội phạm và pháp luật
+suspect|verb|Tội phạm và pháp luật
+swear|verb|Giao tiếp và truyền thông
+sweetener|noun|Nấu ăn;Ăn uống
+sweetness|noun|Ăn uống
+sweet|adjective|Nấu ăn;Ăn uống
+sweet|noun|Ăn uống
+sympathetic|adjective|Tính cách
+sympathise|verb|Bạn bè và các mối quan hệ
+sympathy|noun|Cảm xúc
+system|noun|Khoa học và công nghệ
+table|noun|Nhà cửa
+tabloid|noun|Giao tiếp và truyền thông
+take a break from|phrase|Công việc và kinh doanh
+take a day off|phrase|Công việc và kinh doanh
+take a holiday|phrase|Du lịch
+take a long time|phrase|Thời gian
+take a photo of|phrase|Du lịch;Nghệ thuật và giải trí
+take a route|phrase|Giao thông
+take a trip|phrase|Du lịch
+take aback|phrasal verb|Cảm xúc
+take after|phrasal verb|Gia đình;Cơ thể và ngoại hình
+take an exam|phrase|Học tập
+take back|phrasal verb|Tiền bạc và mua sắm
+take care of|phrase|Gia đình
+take charge of|phrase|Công việc và kinh doanh
+take control of|phrase|Công việc và kinh doanh
+take in|phrasal verb|Tội phạm và pháp luật
+take medicine|phrase|Sức khỏe
+take off clothes|phrase|Quần áo và thời trang
+take off make-up|phrase|Cơ thể và ngoại hình;Quần áo và thời trang
+take off|phrasal verb|Quần áo và thời trang;Giao thông;Công việc và kinh doanh
+take on|phrasal verb|Công việc và kinh doanh
+take over|phrasal verb|Công việc và kinh doanh
+take part in|phrase|Thể thao
+take pity on|phrase|Cảm xúc
+take pleasure in|phrase|Cảm xúc
+take time to do|phrase|Thời gian
+take to|phrasal verb|Bạn bè và các mối quan hệ
+take up time|phrase|Thời gian
+take up|phrasal verb|Nghệ thuật và giải trí
+take your time|phrase|Thời gian
+takeaway|noun|Ăn uống
+take|verb|Học tập
+talent contest|noun phrase|Nghệ thuật và giải trí
+talented at|phrase|Nghệ thuật và giải trí
+talented|adjective|Tính cách;Nghệ thuật và giải trí
+talk about|phrase|Giao tiếp và truyền thông
+talk show|noun phrase|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+talk|verb|Giao tiếp và truyền thông
+task|noun|Công việc và kinh doanh
+taste|noun|Nấu ăn;Ăn uống
+tax|noun|Tiền bạc và mua sắm;Chính trị và xã hội
+tea break|noun phrase|Ăn uống;Công việc và kinh doanh
+teacher|noun|Học tập
+teach|verb|Học tập
+team|noun|Thể thao;Công việc và kinh doanh
+teapot|noun|Nấu ăn;Ăn uống
+tea|noun|Ăn uống
+technical|adjective|Khoa học và công nghệ
+technician|noun|Công việc và kinh doanh;Khoa học và công nghệ
+technological|adjective|Khoa học và công nghệ
+technology|noun|Khoa học và công nghệ
+tell a joke|phrase|Nghệ thuật và giải trí
+tell about|phrase|Giao tiếp và truyền thông
+tell somebody about|phrase|Giao tiếp và truyền thông
+tell somebody something|phrase|Giao tiếp và truyền thông
+tell somebody that|phrase|Giao tiếp và truyền thông
+tell somebody to do|phrase|Giao tiếp và truyền thông
+tell the time|phrase|Thời gian
+tell|verb|Giao tiếp và truyền thông
+term|noun|Chính trị và xã hội
+territory|noun|Chính trị và xã hội
+test|noun|Học tập
+the best medicine|phrase|Sức khỏe
+the next day|phrase|Thời gian
+the other day|phrase|Thời gian
+the view from|phrase|Thiên nhiên và môi trường;Du lịch
+the whole time|phrase|Thời gian
+theft|noun|Tội phạm và pháp luật
+then|adverb|Thời gian
+theory|noun|Khoa học và công nghệ
+therapy|noun|Sức khỏe
+thief|noun|Tội phạm và pháp luật
+thin|adjective|Cơ thể và ngoại hình
+thoughtful|adjective|Tính cách
+threaten to do|phrase|Tội phạm và pháp luật
+threat|noun|Tội phạm và pháp luật
+throughout the world|phrase|Du lịch
+throw a party|phrase|Bạn bè và các mối quan hệ;Nghệ thuật và giải trí
+throw away|phrasal verb|Thiên nhiên và môi trường
+throw|verb|Thể thao
+thunder|noun|Thời tiết
+ticket|noun|Du lịch;Giao thông
+till|noun|Tiền bạc và mua sắm
+time passes|phrase|Thời gian
+timetable|noun|Giao thông;Học tập;Thời gian
+time|noun|Thời gian
+tired of|phrase|Cảm xúc
+today|adverb|Thời gian
+tonight|adverb|Thời gian
+tool|noun|Khoa học và công nghệ
+top|noun|Quần áo và thời trang
+tour a place|phrase|Du lịch
+tour guide|noun phrase|Du lịch
+tourism|noun|Du lịch
+tourist|noun|Du lịch
+tour|noun|Du lịch
+town|noun|Chính trị và xã hội
+track|noun|Thể thao
+trade|verb|Công việc và kinh doanh;Tiền bạc và mua sắm
+traditional|adjective|Chính trị và xã hội
+tradition|noun|Chính trị và xã hội
+traffic|noun|Giao thông
+train to do|phrase|Công việc và kinh doanh
+trainer|noun|Thể thao
+training|noun|Thể thao;Học tập;Công việc và kinh doanh
+train|noun|Giao thông
+train|verb|Thể thao
+translate into|phrase|Học tập;Giao tiếp và truyền thông
+translate|verb|Học tập;Giao tiếp và truyền thông
+translation|noun|Học tập;Giao tiếp và truyền thông
+translator|noun|Học tập;Giao tiếp và truyền thông
+transport|noun|Giao thông
+traveller|noun|Du lịch
+travel|verb|Du lịch
+treatment|noun|Sức khỏe
+treat|verb|Sức khỏe
+tree|noun|Thiên nhiên và môi trường
+trip|noun|Du lịch
+truck|noun|Giao thông
+trust|verb|Bạn bè và các mối quan hệ
+truthful|adjective|Tính cách
+try on clothes|phrase|Quần áo và thời trang
+try on|phrasal verb|Quần áo và thời trang;Tiền bạc và mua sắm
+turn down|phrasal verb|Khoa học và công nghệ
+turn left|phrase|Giao thông
+turn off|phrasal verb|Khoa học và công nghệ
+turn on|phrasal verb|Khoa học và công nghệ
+turn over|phrasal verb|Học tập
+turn round|phrasal verb|Giao thông
+turn up|phrasal verb|Khoa học và công nghệ
+twin|noun|Gia đình
+type|verb|Khoa học và công nghệ
+umbrella|noun|Thời tiết
+umpire|noun|Thể thao
+unamusing|adjective|Cảm xúc
+unappreciative|adjective|Tính cách
+unattractive|adjective|Cơ thể và ngoại hình
+uncaring|adjective|Tính cách
+uncle|noun|Gia đình
+uncommunicative|adjective|Tính cách;Giao tiếp và truyền thông
+uncooperative|adjective|Tính cách
+uncultured|adjective|Tính cách
+under pressure|phrase|Cảm xúc
+under the weather|phrase|Sức khỏe
+understand a joke|phrase|Nghệ thuật và giải trí
+understand|verb|Học tập
+uneconomically|adverb|Tiền bạc và mua sắm
+unemployable|adjective|Công việc và kinh doanh
+unemployed|adjective|Công việc và kinh doanh
+unemployment|noun|Công việc và kinh doanh;Chính trị và xã hội
+unexciting|adjective|Cảm xúc
+unfashionable|adjective|Quần áo và thời trang
+unfashionably|adverb|Quần áo và thời trang
+unfit|adjective|Sức khỏe;Thể thao
+unfriendly|adjective|Bạn bè và các mối quan hệ;Tính cách
+unhappily|adverb|Cảm xúc
+unhappiness|noun|Cảm xúc
+unhappy|adjective|Cảm xúc
+unharmed|adjective|Sức khỏe
+unhelpful|adjective|Tính cách
+union|noun|Công việc và kinh doanh
+unkindness|noun|Bạn bè và các mối quan hệ;Tính cách
+unkind|adjective|Tính cách
+unlawful|adjective|Tội phạm và pháp luật
+unlikeable|adjective|Bạn bè và các mối quan hệ;Tính cách
+unmarried|adjective|Gia đình;Bạn bè và các mối quan hệ
+unofficial|adjective|Chính trị và xã hội
+unpolluted|adjective|Thiên nhiên và môi trường
+unproductive|adjective|Công việc và kinh doanh
+unprofessionally|adverb|Công việc và kinh doanh
+unprofessional|adjective|Công việc và kinh doanh
+unqualified|adjective|Công việc và kinh doanh
+unscientifically|adverb|Khoa học và công nghệ
+unscientific|adjective|Khoa học và công nghệ
+unstylish|adjective|Quần áo và thời trang
+until|conjunction|Thời gian
+unwilling|adjective|Tính cách
+upset|adjective|Cảm xúc
+urban|adjective|Chính trị và xã hội
+usually|adverb|Thời gian
+vacation|noun|Du lịch
+valuable|adjective|Tiền bạc và mua sắm
+valuation|noun|Tiền bạc và mua sắm
+valueless|adjective|Tiền bạc và mua sắm
+value|noun|Tiền bạc và mua sắm
+vandal|noun|Tội phạm và pháp luật
+vegan|noun|Ăn uống
+vegetable|noun|Nấu ăn;Ăn uống
+vegetarian|noun|Ăn uống
+vehicle|noun|Giao thông
+verdict|noun|Tội phạm và pháp luật
+victim|noun|Tội phạm và pháp luật
+viewer|noun|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+view|noun|Thiên nhiên và môi trường;Du lịch
+violence|noun|Tội phạm và pháp luật
+visitor|noun|Du lịch
+visit|verb|Bạn bè và các mối quan hệ;Du lịch
+vitamin|noun|Sức khỏe;Ăn uống
+voice an opinion|phrase|Giao tiếp và truyền thông
+voice|noun|Cơ thể và ngoại hình;Giao tiếp và truyền thông
+vote|verb|Chính trị và xã hội
+voyage|noun|Du lịch
+wage increase|noun phrase|Công việc và kinh doanh;Tiền bạc và mua sắm
+wage|noun|Công việc và kinh doanh;Tiền bạc và mua sắm
+walk|verb|Giao thông
+wallet|noun|Quần áo và thời trang;Tiền bạc và mua sắm
+wall|noun|Nhà cửa
+ward|noun|Sức khỏe
+war|noun|Chính trị và xã hội
+wash the dishes|phrase|Ăn uống;Nhà cửa
+wash up|phrasal verb|Nhà cửa
+wash your hands|phrase|Cơ thể và ngoại hình
+washing machine|noun phrase|Nhà cửa;Quần áo và thời trang;Khoa học và công nghệ
+waste your time|phrase|Thời gian
+waste|noun|Thiên nhiên và môi trường
+water|noun|Thiên nhiên và môi trường
+wealthy|adjective|Tiền bạc và mua sắm
+wealth|noun|Tiền bạc và mua sắm
+weapon|noun|Tội phạm và pháp luật
+wear a disguise|phrase|Cơ thể và ngoại hình;Quần áo và thời trang
+wear clothes|phrase|Quần áo và thời trang
+wear make-up|phrase|Cơ thể và ngoại hình;Quần áo và thời trang
+wear off|phrasal verb|Sức khỏe
+wear out|phrasal verb|Quần áo và thời trang
+wear|verb|Quần áo và thời trang
+weather forecast|noun phrase|Thời tiết
+weather|noun|Thời tiết
+website|noun|Khoa học và công nghệ;Giao tiếp và truyền thông
+week|noun|Thời gian
+weight|noun|Cơ thể và ngoại hình
+weigh|verb|Cơ thể và ngoại hình
+while|conjunction|Thời gian
+whisk|verb|Nấu ăn
+whisper|verb|Giao tiếp và truyền thông
+wife|noun|Gia đình
+wildlife|noun|Thiên nhiên và môi trường;Động vật
+wild|adjective|Thiên nhiên và môi trường;Động vật
+willing|adjective|Tính cách
+win an argument|phrase|Giao tiếp và truyền thông
+win money|phrase|Tiền bạc và mua sắm
+window shopping|noun phrase|Tiền bạc và mua sắm
+window|noun|Nhà cửa
+wind|noun|Thời tiết;Thiên nhiên và môi trường
+win|verb|Thể thao
+with the introduction of|phrase|Khoa học và công nghệ
+witness|noun|Tội phạm và pháp luật
+wooden|adjective|Thiên nhiên và môi trường
+wood|noun|Thiên nhiên và môi trường
+word|noun|Học tập;Giao tiếp và truyền thông
+work as|phrase|Công việc và kinh doanh
+work at|phrase|Công việc và kinh doanh
+work for|phrase|Công việc và kinh doanh
+work hard|phrase|Công việc và kinh doanh
+work in|phrase|Công việc và kinh doanh
+worker|noun|Công việc và kinh doanh
+working|adjective|Công việc và kinh doanh
+works|noun|Nghệ thuật và giải trí
+work|noun|Công việc và kinh doanh
+work|verb|Công việc và kinh doanh
+world record|noun phrase|Thể thao
+worldwide|adjective|Chính trị và xã hội
+worldwide|adverb|Du lịch;Chính trị và xã hội
+world|noun|Thiên nhiên và môi trường;Chính trị và xã hội
+worried about|phrase|Cảm xúc
+worried that|phrase|Cảm xúc
+worry about|phrase|Cảm xúc
+worry|verb|Cảm xúc
+write about|phrase|Giao tiếp và truyền thông
+write down|phrasal verb|Học tập
+write somebody something|phrase|Giao tiếp và truyền thông
+write something down|phrase|Học tập
+write to|phrase|Giao tiếp và truyền thông
+writer|noun|Nghệ thuật và giải trí;Giao tiếp và truyền thông
+write|verb|Học tập;Giao tiếp và truyền thông
+writing|noun|Học tập;Giao tiếp và truyền thông
+written|adjective|Giao tiếp và truyền thông
+wrote|verb|Giao tiếp và truyền thông
+yard|noun|Nhà cửa
+year|noun|Thời gian
+yell|verb|Giao tiếp và truyền thông
+yet|adverb|Thời gian
+young|adjective|Cơ thể và ngoại hình
+your go|phrase|Thể thao
+youth club|noun phrase|Nghệ thuật và giải trí;Chính trị và xã hội
+zoo|noun|Động vật
+action|noun|exciting things that happen in a film, such as fights and car chases|Nghệ thuật và giải trí
+action|noun|something that a person does, often to solve a problem|
+act|verb|to be a character in a film or play|Nghệ thuật và giải trí
+act|verb|to do something about a situation instead of only talking|
+act|verb|to do something or behave in a certain way|
+attraction|noun|a thing that makes people want to come or buy|
+attraction|noun|an interesting place that people like to visit|Du lịch
+break out|phrasal verb|(of a disease or war) to start suddenly|Sức khỏe
+break out|phrasal verb|to get out of a prison by force|Tội phạm và pháp luật
+break|verb|to go against a law, a rule or a promise|Tội phạm và pháp luật
+break|verb|to make something go into pieces by dropping or hitting it|
+break|verb|to separate into pieces, or to damage something|
+bring up|phrasal verb|to raise a child until he or she is grown up|Gia đình
+bring up|phrasal verb|to start talking about a certain subject|Giao tiếp và truyền thông
+catch on|phrasal verb|to become something that everybody wants or does|
+catch on|phrasal verb|to understand something, often slowly|Học tập
+catch|verb|to get on a bus or train before it leaves|Giao thông
+catch|verb|to take hold of something that is moving|
+change|verb|to become different, or to make something different|
+change|verb|to swap money from one country for money from another|Du lịch;Tiền bạc và mua sắm
+charge|verb|(of the police) to say officially that someone did a crime|Tội phạm và pháp luật
+charge|verb|to ask someone to pay an amount of money|Tiền bạc và mua sắm
+clear up|phrasal verb|(of the weather) to get better|Thời tiết
+clear up|phrasal verb|to make a place clean and tidy again|Nhà cửa
+clear|adjective|easy to see, hear or understand|
+clear|adjective|easy to understand|
+clear|adjective|without clouds, so that you can see the sky|Thời tiết
+close|adjective|knowing and loving each other very much|Bạn bè và các mối quan hệ
+close|adjective|only a little distance away|
+coach|noun|a comfortable bus for long trips|Giao thông
+coach|noun|a person who trains a sports team or player|Thể thao
+coach|noun|someone who teaches a sports team and helps it play better|Thể thao
+come on|phrasal verb|to make progress or get better|
+come on|phrasal verb|to start being shown on TV|Nghệ thuật và giải trí
+come on|phrasal verb|used to tell someone to be quicker|
+come round|phrasal verb|to come and see someone at their home|Bạn bè và các mối quan hệ
+come round|phrasal verb|to happen again at its regular time|
+come round|phrasal verb|to wake up after being unconscious|Sức khỏe
+commercial|adjective|related to buying and selling things|Công việc và kinh doanh
+commercial|adjective|used for shops, offices and trade|Công việc và kinh doanh;Tiền bạc và mua sắm
+company|noun|a business that makes or sells things|Công việc và kinh doanh
+company|noun|the fact of being with someone, so that you are not alone|Bạn bè và các mối quan hệ
+cool|adjective|a little cold, or very good and fashionable|Quần áo và thời trang;Thời tiết
+cool|adjective|fashionable in a way that people admire|Quần áo và thời trang
+couple|noun|two people who are married or in a relationship|Gia đình;Bạn bè và các mối quan hệ
+couple|noun|two, or a small number|
+course|noun|a large piece of land made for playing golf|Thể thao
+course|noun|a number of lessons on one subject|Học tập
+course|noun|a set of lessons about a subject|Học tập
+court|noun|a place where a judge decides legal questions|Tội phạm và pháp luật
+court|noun|the marked area where people play tennis or basketball|Thể thao
+court|noun|the place where a judge decides if someone broke the law|Tội phạm và pháp luật
+cut off|phrasal verb|to end a phone call suddenly by breaking the line|Giao tiếp và truyền thông
+cut off|phrasal verb|to make it impossible to get to or leave a place|
+cut off|phrasal verb|to remove a piece of something with scissors or a knife|
+cut off|phrasal verb|to stop the supply of power, water or gas|Khoa học và công nghệ
+do up|phrasal verb|to close a piece of clothing with its buttons or zip|Quần áo và thời trang
+do up|phrasal verb|to repair and decorate an old building|Nhà cửa
+draw|verb|to finish a game with the same score as the other side|Thể thao
+draw|verb|to make a picture with a pencil or pen|Nghệ thuật và giải trí
+drop off|phrasal verb|to drive someone somewhere and leave them there|Giao thông
+drop off|phrasal verb|to fall asleep without meaning to|
+energy|noun|the power to do work or be active|Khoa học và công nghệ
+energy|noun|the power your body has to do things|Sức khỏe
+fail|verb|to not pass a test|Học tập
+fail|verb|to not succeed|
+fall for|phrasal verb|to believe a trick or a lie|
+fall for|phrasal verb|to start to love someone suddenly|Bạn bè và các mối quan hệ
+fly|verb|to go somewhere by plane, or to move with wings as birds do|Động vật;Giao thông
+fly|verb|to move through the air|
+fortune|noun|good luck|
+fortune|noun|so much money that it makes you rich|Tiền bạc và mua sắm
+frozen|adjective|made very cold and hard so that it stays good for a long time|Nấu ăn
+frozen|adjective|so cold that the water has gone hard|Thời tiết
+get on with|phrasal verb|to have a friendly relationship with someone|Bạn bè và các mối quan hệ
+get on with|phrasal verb|to start or continue a job|Công việc và kinh doanh
+go off|phrasal verb|to become bad and not safe to eat or drink|Ăn uống
+go off|phrasal verb|to explode|
+go off|phrasal verb|to like something less and less until you don't want it|
+grow|verb|to get bigger or taller|
+grow|verb|to put plants in the ground and take care of them|Thiên nhiên và môi trường
+hang up|phrasal verb|to put clothes on a hook|Nhà cửa;Quần áo và thời trang
+hang up|phrasal verb|to put the phone down when you finish talking|Giao tiếp và truyền thông
+introduce|verb|to bring in something new so that people can use it|Khoa học và công nghệ
+introduce|verb|to tell people each other's names when they first meet|Bạn bè và các mối quan hệ
+introduction|noun|the first part of a book, which tells you what it is going to cover|
+introduction|noun|the moment when people learn each other's names|Bạn bè và các mối quan hệ
+lose|verb|to not know where you have put something|
+lose|verb|to not win, or to no longer have something|Thể thao
+loss|noun|a game that a team does not win|Thể thao
+loss|noun|the fact of no longer having something|
+maintain|verb|to keep a building or machine in good condition|Nhà cửa
+maintain|verb|to keep something at the same level|
+maintain|verb|to keep something in good condition or at the same level|
+make out|phrasal verb|to manage to see, hear or read something that is not clear|
+make out|phrasal verb|to write a cheque with someone's name on it|Tiền bạc và mua sắm
+make up|phrasal verb|to forgive each other and be friends like before|Bạn bè và các mối quan hệ
+make up|phrasal verb|to think of a story that is not true|
+miss|verb|to arrive too late to get on a bus, train or plane|Giao thông
+miss|verb|to feel sad because someone is not with you|Bạn bè và các mối quan hệ;Cảm xúc
+operate|verb|to cut into someone's body to repair it|Sức khỏe
+operate|verb|to work or be in action|Khoa học và công nghệ
+pick up|phrasal verb|to go and collect someone in your car|Giao thông
+pick up|phrasal verb|to lift something with your hand|
+play|verb|to do a sport or a game, for example football or chess|Thể thao
+play|verb|to do something for fun, or to take part in a game|
+play|verb|to use a piano, guitar, drum and so on to make a tune|Nghệ thuật và giải trí
+prepare|verb|to do the work that is needed before something can be used or eaten|Nấu ăn
+prepare|verb|to get ready for something|
+prepare|verb|to get ready, or to make something ready|
+pressure|noun|an attempt to make someone do something they may not want to do|
+pressure|noun|the worry you feel when you have too much to do|Cảm xúc
+professional|adjective|doing a sport or activity as a paid job|Thể thao;Công việc và kinh doanh
+professional|adjective|doing something as a paid job, or with great skill|Công việc và kinh doanh
+program|noun|a set of instructions that makes a computer do a job|Khoa học và công nghệ
+program|noun|a show on TV or radio, or a set of instructions for a computer|Nghệ thuật và giải trí;Khoa học và công nghệ
+program|noun|something you install on a computer so that it can do a job|Khoa học và công nghệ
+proud of|phrase|feeling pleased because someone close to you has done well|Bạn bè và các mối quan hệ;Cảm xúc
+proud of|phrase|very pleased with something good that you have or did|Cảm xúc
+put off|phrasal verb|to change an event to a later time|Công việc và kinh doanh;Thời gian
+put off|phrasal verb|to make someone stop liking or wanting something|
+put on|phrasal verb|to become heavier by a certain amount|Cơ thể và ngoại hình
+put on|phrasal verb|to organise a show or play for people to watch|Nghệ thuật và giải trí
+put on|phrasal verb|to start wearing clothes or shoes|Quần áo và thời trang
+relation|noun|a link between two things, where one may change the other|
+relation|noun|someone in your family|Gia đình
+result|noun|something that happens because of another thing|
+result|noun|something that happens because of something else|
+result|noun|the grade that tells you if you passed|Học tập
+run|verb|to make a service available, such as buses or classes|Giao thông
+run|verb|to move very fast on your feet|Thể thao
+save|verb|to keep money so that you can use it later|Tiền bạc và mua sắm
+save|verb|to keep someone or something from danger|
+save|verb|to keep something for later|
+save|verb|to take someone out of danger or stop them from dying|
+set out|phrasal verb|to arrange ideas or things in a clear way|
+set out|phrasal verb|to leave home at the start of a long trip|Du lịch
+set out|phrasal verb|to start doing something with a clear goal in your mind|
+star|noun|a small bright light you see in the sky at night|Thiên nhiên và môi trường
+star|noun|a very famous singer, actor or sports person|Nghệ thuật và giải trí
+stay|verb|to remain in a place and not leave|
+stay|verb|to sleep for one or more nights in a hotel or another person's home|Du lịch
+strong|adjective|able to lift heavy things or not easily broken|Cơ thể và ngoại hình
+strong|adjective|having a lot of power; not weak|
+support|verb|to be on someone's side and help them|Bạn bè và các mối quan hệ
+support|verb|to give someone the money they need for food and a home|Tiền bạc và mua sắm
+support|verb|to help someone, often when life is hard|Bạn bè và các mối quan hệ
+support|verb|to help someone, or to agree with them|
+surprise|noun|a gift or event that nobody told you about|
+surprise|noun|something that you did not expect|Cảm xúc
+take off|phrasal verb|(of a career, product or idea) to start going very well|Công việc và kinh doanh
+take off|phrasal verb|to go up into the air, as a plane does when a flight starts|Giao thông
+take off|phrasal verb|to remove something you are wearing|Quần áo và thời trang
+take to|phrasal verb|to begin doing something often, as a habit|
+take to|phrasal verb|to start liking something or someone soon after the first try|Bạn bè và các mối quan hệ
+take|verb|to carry something with you from here to another place|
+take|verb|to do an exam|Học tập
+take|verb|to get something and carry it or go with it|
+top|noun|a T-shirt, blouse or jumper|Quần áo và thời trang
+top|noun|the highest part of something|
+treat|verb|(of a doctor) to try to make a sick person well|Sức khỏe
+treat|verb|to behave towards someone in a certain way|
+turn down|phrasal verb|to make a machine quieter or less strong|Khoa học và công nghệ
+turn down|phrasal verb|to say no to an offer|
+turn up|phrasal verb|to arrive or appear|
+turn up|phrasal verb|to make a machine louder or stronger|Khoa học và công nghệ
