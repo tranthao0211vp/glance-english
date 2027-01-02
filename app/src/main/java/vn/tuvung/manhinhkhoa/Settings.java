@@ -34,6 +34,11 @@ final class Settings {
         return prefs(context).getStringSet("groupsOff", Collections.<String>emptySet());
     }
 
+    /** Các chủ đề đang chọn. Trống nghĩa là học mọi chủ đề. */
+    static Set<String> topics(Context context) {
+        return prefs(context).getStringSet("topics", Collections.<String>emptySet());
+    }
+
     static int timesPerDay(Context context) {
         return prefs(context).getInt("times", 6);
     }

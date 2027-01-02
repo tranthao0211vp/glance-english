@@ -66,21 +66,62 @@ final class Groups {
     }
 
     /**
-     * Các từ của những nhóm đang chọn. Nếu không còn nhóm nào thì lấy tất cả. Từ có trong nhiều
-     * nhóm chỉ lấy theo nhóm đứng sau.
+     * Các từ thuộc nhóm và chủ đề đang chọn. Nếu không còn từ nào thì bỏ lọc theo chủ đề, rồi
+     * bỏ lọc theo nhóm, để luôn có từ để hiện.
      */
     static List<Word> selectedWords(Context context) {
         Set<String> off = Settings.groupsOff(context);
-        Map<String, List<Word>> chosen = new LinkedHashMap<>();
-        Map<String, List<Word>> all = new LinkedHashMap<>();
+        List<Word> words = words(context, off, Settings.topics(context));
+        if (words.isEmpty()) {
+            words = words(context, off, Collections.<String>emptySet());
+        }
+        return words.isEmpty() ? flatten(all(context, Collections.<String>emptySet())) : words;
+    }
+
+    /** Các từ của những nhóm không bị bỏ chọn, lọc theo chủ đề nếu có chọn chủ đề. */
+    static List<Word> words(Context context, Set<String> groupsOff, Set<String> topics) {
+        List<Word> words = flatten(all(context, groupsOff));
+        words.removeIf(word -> !Topics.matches(context, word, topics));
+        return words;
+    }
+
+    /**
+     * Tìm các từ trong mọi nhóm, kể cả nhóm đang bỏ chọn. Kết quả giữ đúng thứ tự đã cho, từ
+     * không có trong kho thì đi với danh sách trống.
+     */
+    static Map<String, List<Word>> find(Context context, Set<String> texts) {
+        Map<String, List<Word>> all = all(context, Collections.<String>emptySet());
+        Map<String, List<Word>> result = new LinkedHashMap<>();
+        for (String text : texts) {
+            List<Word> found = new ArrayList<>();
+            List<Word> exact = all.get(text.toLowerCase(Locale.ROOT));
+            if (exact != null) {
+                found.addAll(exact);
+            } else {
+                // Một số mục gộp nhiều dạng, ví dụ "a/an".
+                for (List<Word> words : all.values()) {
+                    for (String form : words.get(0).text.split("/")) {
+                        if (form.trim().equalsIgnoreCase(text)) {
+                            found.addAll(words);
+                            break;
+                        }
+                    }
+                }
+            }
+            result.put(text, found);
+        }
+        return result;
+    }
+
+    /** Từ có trong nhiều nhóm chỉ lấy theo nhóm đứng sau. */
+    private static Map<String, List<Word>> all(Context context, Set<String> groupsOff) {
+        Map<String, List<Word>> words = new LinkedHashMap<>();
         for (String group : names(context)) {
-            Map<String, List<Word>> words = byText(context, group);
-            all.putAll(words);
-            if (!off.contains(group)) {
-                chosen.putAll(words);
+            if (!groupsOff.contains(group)) {
+                words.putAll(byText(context, group));
             }
         }
-        return flatten(chosen.isEmpty() ? all : chosen);
+        return words;
     }
 
     /** Thêm từ vào nhóm, thay cho các từ trùng đã thêm trước đó. Trả về số từ đã thêm. */

@@ -67,6 +67,10 @@ public class SpeakService extends Service implements TextToSpeech.OnInitListener
 
     private void speak() {
         Word word = Word.current(this);
+        if (word.example.isEmpty()) {
+            speech.speak(word.text, TextToSpeech.QUEUE_FLUSH, null, LAST);
+            return;
+        }
         speech.speak(word.text, TextToSpeech.QUEUE_FLUSH, null, "word");
         speech.playSilentUtterance(500, TextToSpeech.QUEUE_ADD, "pause");
         speech.speak(word.example, TextToSpeech.QUEUE_ADD, null, LAST);

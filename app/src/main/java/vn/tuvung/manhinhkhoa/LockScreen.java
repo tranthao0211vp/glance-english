@@ -24,6 +24,8 @@ import android.util.DisplayMetrics;
 import android.view.Display;
 
 import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
 
 /** Đưa từ vựng ra màn hình khóa bằng hình nền và thông báo ghim. */
 final class LockScreen {
@@ -110,10 +112,10 @@ final class LockScreen {
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 
         builder.setSmallIcon(R.drawable.ic_notification)
-                .setContentTitle(word.text + "  " + word.ipa)
-                .setContentText("(" + word.type + ") " + word.meaning)
-                .setStyle(new Notification.BigTextStyle().bigText(
-                        "(" + word.type + ") " + word.meaning + "\nE.g. " + word.example))
+                .setContentTitle((word.text + "  " + word.ipa).trim())
+                .setContentText(word.definition())
+                .setStyle(new Notification.BigTextStyle().bigText(word.definition()
+                        + (word.example.isEmpty() ? "" : "\nE.g. " + word.example)))
                 .setColor(0xFF1F7A6D)
                 .setVisibility(Notification.VISIBILITY_PUBLIC)
                 .setOngoing(true)
@@ -153,7 +155,7 @@ final class LockScreen {
 
         // Thu nhỏ chữ cho tới khi vừa vùng hiển thị.
         float scale = 1f;
-        StaticLayout[] parts = layouts(word, width, textWidth, scale);
+        List<StaticLayout> parts = layouts(word, width, textWidth, scale);
         float gap = width * 0.022f;
         while (totalHeight(parts, gap) > available && scale > 0.5f) {
             scale -= 0.05f;
@@ -168,7 +170,7 @@ final class LockScreen {
         return bitmap;
     }
 
-    private static StaticLayout[] layouts(Word word, int width, int textWidth, float scale) {
+    private static List<StaticLayout> layouts(Word word, int width, int textWidth, float scale) {
         float title = width * 0.115f * scale;
         // Từ dài phải nằm gọn trên một dòng.
         TextPaint measure = new TextPaint();
@@ -178,15 +180,20 @@ final class LockScreen {
         if (measured > textWidth) {
             title *= textWidth / measured * 0.98f;
         }
-        return new StaticLayout[] {
-                layout(word.text, title, Color.WHITE, Typeface.DEFAULT_BOLD, textWidth),
-                layout(word.ipa + "   " + word.type, width * 0.05f * scale, 0xFFFFE3A3,
-                        Typeface.DEFAULT, textWidth),
-                layout(word.meaning, width * 0.05f * scale, Color.WHITE,
-                        Typeface.DEFAULT, textWidth),
-                layout("“" + word.example + "”", width * 0.045f * scale, 0xFFE3EAF0,
-                        Typeface.create(Typeface.DEFAULT, Typeface.ITALIC), textWidth),
-        };
+        List<StaticLayout> parts = new ArrayList<>();
+        parts.add(layout(word.text, title, Color.WHITE, Typeface.DEFAULT_BOLD, textWidth));
+        String sound = (word.ipa + "   " + word.type).trim();
+        if (!sound.isEmpty()) {
+            parts.add(layout(sound, width * 0.05f * scale, 0xFFFFE3A3,
+                    Typeface.DEFAULT, textWidth));
+        }
+        parts.add(layout(word.meaning, width * 0.05f * scale, Color.WHITE,
+                Typeface.DEFAULT, textWidth));
+        if (!word.example.isEmpty()) {
+            parts.add(layout("“" + word.example + "”", width * 0.045f * scale, 0xFFE3EAF0,
+                    Typeface.create(Typeface.DEFAULT, Typeface.ITALIC), textWidth));
+        }
+        return parts;
     }
 
     private static StaticLayout layout(String text, float size, int color, Typeface typeface,
@@ -201,8 +208,8 @@ final class LockScreen {
                 .build();
     }
 
-    private static float totalHeight(StaticLayout[] parts, float gap) {
-        float total = gap * (parts.length - 1);
+    private static float totalHeight(List<StaticLayout> parts, float gap) {
+        float total = gap * (parts.size() - 1);
         for (StaticLayout part : parts) {
             total += part.getHeight();
         }

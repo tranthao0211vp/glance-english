@@ -32,10 +32,14 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Date;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 
@@ -58,8 +62,13 @@ public class MainActivity extends Activity {
     private NumberPicker endPicker;
     private Button saveButton;
     private Button nextButton;
+    private TextView todayView;
+    private Button normalButton;
+    private Button topicButton;
     private LinearLayout groupList;
     private final Map<String, CheckBox> groupBoxes = new LinkedHashMap<>();
+    /** Chủ đề đang chọn trên màn hình, chỉ có hiệu lực sau khi bấm lưu. */
+    private final Set<String> topics = new HashSet<>();
 
     @Override
     protected void onCreate(Bundle state) {
@@ -74,10 +83,18 @@ public class MainActivity extends Activity {
         nextButton = button(page, "Từ tiếp theo", v -> nextWord());
         button(page, "Nghe phát âm", v -> startService(new Intent(this, SpeakService.class)));
 
+        heading(page, "Từ muốn học hôm nay");
+        todayView = text(page, 15, 0xFF333333);
+        button(page, "Điền từ cho hôm nay", v -> askTodayWords());
+        normalButton = button(page, "Bỏ các từ này, học như bình thường",
+                v -> applyToday(Collections.<Word>emptyList()));
+
         heading(page, "Nhóm từ muốn học");
         groupList = new LinearLayout(this);
         groupList.setOrientation(LinearLayout.VERTICAL);
         page.addView(groupList);
+        topics.addAll(Settings.topics(this));
+        topicButton = button(page, "", v -> chooseTopics());
         showGroups(Settings.groupsOff(this));
         button(page, "Thêm từ bằng cách dán", v -> pasteWords());
         button(page, "Thêm từ từ file .txt", v -> pickFile());
@@ -124,8 +141,15 @@ public class MainActivity extends Activity {
     private void refresh() {
         Word word = Word.current(this);
         wordView.setText(word.text);
-        detailView.setText(word.ipa + "   " + word.type + "\n\n" + word.meaning
-                + "\n\nE.g. " + word.example);
+        detailView.setText(((word.ipa + "   " + word.type).trim() + "\n\n" + word.meaning).trim()
+                + (word.example.isEmpty() ? "" : "\n\nE.g. " + word.example));
+
+        Set<String> today = texts(Word.today(this));
+        todayView.setText(today.isEmpty()
+                ? "Chưa chọn. Ứng dụng đang lấy từ trong các nhóm bên dưới."
+                : "Hôm nay chỉ hiện: " + String.join(", ", today)
+                        + ". Sang ngày mai ứng dụng tự trở lại bình thường.");
+        normalButton.setVisibility(today.isEmpty() ? View.GONE : View.VISIBLE);
 
         if (!Settings.active(this)) {
             statusView.setText("Chưa bật. Hãy bấm “Lưu và áp dụng”.");
@@ -157,8 +181,13 @@ public class MainActivity extends Activity {
             toast("Hãy chọn ít nhất một nhóm từ");
             return;
         }
+        if (Groups.words(this, off, topics).isEmpty()) {
+            toast("Các nhóm đang chọn không có từ nào thuộc chủ đề này");
+            return;
+        }
         Settings.prefs(this).edit()
                 .putStringSet("groupsOff", off)
+                .putStringSet("topics", new HashSet<>(topics))
                 .putBoolean("active", true)
                 .putBoolean("wallpaper", wallpaperSwitch.isChecked())
                 .putBoolean("notification", notificationSwitch.isChecked())
@@ -238,6 +267,7 @@ public class MainActivity extends Activity {
             box.setText(group + " (" + Groups.words(this, group).size() + " từ)");
             box.setTextSize(16);
             box.setChecked(!off.contains(group));
+            box.setOnCheckedChangeListener((view, checked) -> showTopics());
             row.addView(box, new LinearLayout.LayoutParams(
                     0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
             if (Groups.hasAdded(this, group)) {
@@ -246,6 +276,184 @@ public class MainActivity extends Activity {
             groupList.addView(row);
             groupBoxes.put(group, box);
         }
+        showTopics();
+    }
+
+    private void showTopics() {
+        topicButton.setText(topics.isEmpty() ? "Chủ đề: tất cả"
+                : "Chủ đề: " + String.join(", ", topics) + " ("
+                        + Groups.words(this, groupsOffOnScreen(), topics).size() + " từ)");
+    }
+
+    /** Chỉ liệt kê chủ đề có từ trong các nhóm đang tích. */
+    private void chooseTopics() {
+        Map<String, Integer> counts = Topics.counts(this,
+                Groups.words(this, groupsOffOnScreen(), Collections.<String>emptySet()));
+        if (counts.isEmpty()) {
+            toast("Các nhóm đang chọn chưa được chia chủ đề");
+            return;
+        }
+        String[] names = counts.keySet().toArray(new String[0]);
+        String[] labels = new String[names.length];
+        boolean[] checked = new boolean[names.length];
+        for (int i = 0; i < names.length; i++) {
+            labels[i] = names[i] + " (" + counts.get(names[i]) + " từ)";
+            checked[i] = topics.contains(names[i]);
+        }
+        new AlertDialog.Builder(this)
+                .setTitle("Chọn chủ đề muốn học")
+                .setMultiChoiceItems(labels, checked,
+                        (dialog, which, isChecked) -> checked[which] = isChecked)
+                .setNeutralButton("Tất cả chủ đề", (dialog, which) -> {
+                    topics.clear();
+                    showTopics();
+                    toast("Hãy bấm “Lưu và áp dụng” để dùng lựa chọn này");
+                })
+                .setNegativeButton("Hủy", null)
+                .setPositiveButton("Chọn", (dialog, which) -> {
+                    topics.clear();
+                    for (int i = 0; i < names.length; i++) {
+                        if (checked[i]) {
+                            topics.add(names[i]);
+                        }
+                    }
+                    showTopics();
+                    toast("Hãy bấm “Lưu và áp dụng” để dùng lựa chọn này");
+                })
+                .show();
+    }
+
+    private static Set<String> texts(List<Word> words) {
+        Set<String> texts = new LinkedHashSet<>();
+        for (Word word : words) {
+            texts.add(word.text);
+        }
+        return texts;
+    }
+
+    private void askTodayWords() {
+        EditText input = new EditText(this);
+        input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE);
+        input.setMinLines(3);
+        input.setMaxLines(8);
+        input.setGravity(Gravity.TOP);
+        input.setHint("rain, snow, umbrella");
+        input.setText(String.join("\n", texts(Word.today(this))));
+        new AlertDialog.Builder(this)
+                .setTitle("Hôm nay muốn học từ nào?")
+                .setMessage("Gõ từ tiếng Anh, cách nhau bằng dấu phẩy hoặc xuống dòng.")
+                .setView(input)
+                .setNegativeButton("Hủy", null)
+                .setPositiveButton("Tiếp tục",
+                        (dialog, which) -> findTodayWords(input.getText().toString()))
+                .show();
+    }
+
+    private void findTodayWords(String typed) {
+        Set<String> texts = new LinkedHashSet<>();
+        Set<String> seen = new HashSet<>();
+        for (String part : typed.split("[,;\\r\\n]+")) {
+            String text = clean(part);
+            if (!text.isEmpty() && seen.add(text.toLowerCase(Locale.ROOT))) {
+                texts.add(text);
+            }
+        }
+        if (texts.isEmpty()) {
+            toast("Chưa nhập từ nào");
+            return;
+        }
+        Map<String, List<Word>> found = Groups.find(this, texts);
+        // Từ đã tự điền nghĩa trước đó trong ngày thì không hỏi lại.
+        for (Word word : Word.today(this)) {
+            for (Map.Entry<String, List<Word>> entry : found.entrySet()) {
+                if (entry.getValue().isEmpty() && entry.getKey().equalsIgnoreCase(word.text)) {
+                    entry.getValue().add(word);
+                }
+            }
+        }
+        List<String> missing = new ArrayList<>();
+        for (Map.Entry<String, List<Word>> entry : found.entrySet()) {
+            if (entry.getValue().isEmpty()) {
+                missing.add(entry.getKey());
+            }
+        }
+        fillMissing(found, missing, 0);
+    }
+
+    /** Lần lượt hỏi nghĩa của từng từ chưa có trong kho, rồi áp dụng cả danh sách. */
+    private void fillMissing(Map<String, List<Word>> found, List<String> missing, int index) {
+        if (index == missing.size()) {
+            List<Word> words = new ArrayList<>();
+            for (List<Word> meanings : found.values()) {
+                words.addAll(meanings);
+            }
+            if (words.isEmpty()) {
+                toast("Không có từ nào để hiện");
+            } else {
+                applyToday(words);
+            }
+            return;
+        }
+        String text = missing.get(index);
+        LinearLayout form = new LinearLayout(this);
+        form.setOrientation(LinearLayout.VERTICAL);
+        form.setPadding(dp(20), 0, dp(20), 0);
+        EditText meaning = field(form, "Nghĩa (bắt buộc)");
+        EditText type = field(form, "Loại từ, ví dụ: noun");
+        EditText ipa = field(form, "Phiên âm IPA");
+        EditText example = field(form, "Câu ví dụ");
+        ScrollView scroll = new ScrollView(this);
+        scroll.addView(form);
+        AlertDialog dialog = new AlertDialog.Builder(this)
+                .setTitle("Kho chưa có từ “" + text + "”")
+                .setMessage("Kiểm tra lại chính tả, hoặc tự điền nghĩa để hiện từ này hôm nay.")
+                .setView(scroll)
+                .setNeutralButton("Hủy", null)
+                .setNegativeButton("Bỏ qua từ này",
+                        (view, which) -> fillMissing(found, missing, index + 1))
+                .setPositiveButton("Dùng từ này", null)
+                .create();
+        dialog.setCanceledOnTouchOutside(false);
+        dialog.show();
+        // Gắn riêng để hộp thoại không tự đóng khi còn thiếu nghĩa.
+        dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(v -> {
+            if (value(meaning).isEmpty()) {
+                meaning.setError("Hãy điền nghĩa");
+                return;
+            }
+            found.get(text).add(Word.custom(text, value(type), value(ipa), value(meaning),
+                    value(example)));
+            dialog.dismiss();
+            fillMissing(found, missing, index + 1);
+        });
+    }
+
+    private void applyToday(List<Word> words) {
+        Word.setToday(this, words);
+        if (Settings.active(this)) {
+            Scheduler.schedule(this);
+            update(false);
+        } else {
+            refresh();
+            toast("Hãy bấm “Lưu và áp dụng” để hiện từ trên màn hình khóa");
+        }
+    }
+
+    private EditText field(LinearLayout parent, String hint) {
+        EditText view = new EditText(this);
+        view.setSingleLine(true);
+        view.setHint(hint);
+        parent.addView(view);
+        return view;
+    }
+
+    private static String value(EditText field) {
+        return clean(field.getText().toString());
+    }
+
+    /** Bỏ dấu ngăn cách của file từ và khoảng trắng thừa, đổi dấu nháy cong thành nháy thẳng. */
+    private static String clean(String text) {
+        return text.replace('|', '/').replace('’', '\'').replaceAll("\\s+", " ").trim();
     }
 
     private void confirmDelete(String group) {
