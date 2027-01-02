@@ -7,6 +7,8 @@ Features:
 * You choose how many times a day the word changes, and between which hours
 * "Listen" button reads the word and the example aloud, using the text-to-speech engine on your phone
 * Word groups to choose from: A2, B1, B2 and 1000 common words
+* Pick topics within the word groups, such as weather or cooking
+* Type the words you want to study just for today
 * Add your own words and groups by pasting text or opening a .txt file
 
 Good to know:
